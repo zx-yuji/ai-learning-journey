@@ -1,0 +1,1680 @@
+
+<!doctype html>
+<html lang="zh" class="no-js">
+  <head>
+    
+      <meta charset="utf-8">
+      <meta name="viewport" content="width=device-width,initial-scale=1">
+      
+        <meta name="description" content="记录我从零开始学习 AI 的经历、踩坑与收获">
+      
+      
+      
+        <link rel="canonical" href="https://zx-yuji.github.io/ai-learning-journey/records/2026-11-28/">
+      
+      
+        <link rel="prev" href="../">
+      
+      
+        <link rel="next" href="../2026-11-27/">
+      
+      
+        
+      
+      
+      <link rel="icon" href="../../assets/images/favicon.png">
+      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.8.2">
+    
+    
+      
+        <title>2026-11-28 - AI 学习之旅</title>
+      
+    
+    
+      <link rel="stylesheet" href="../../assets/stylesheets/main.57a0d79d.min.css">
+      
+        
+        <link rel="stylesheet" href="../../assets/stylesheets/palette.fb2fffe2.min.css">
+      
+      
+
+
+    
+    
+      
+    
+    
+      
+        
+        
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Roboto:300,300i,400,400i,700,700i%7CRoboto+Mono:400,400i,700,700i&display=fallback">
+        <style>:root{--md-text-font:"Roboto";--md-code-font:"Roboto Mono"}</style>
+      
+    
+    
+    <script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+    
+      
+
+    
+    
+  </head>
+  
+  
+    
+    
+      
+    
+    
+    
+    
+    <body dir="ltr" data-md-color-scheme="default" data-md-color-primary="indigo" data-md-color-accent="indigo">
+  
+    
+    <input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+    <input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+    <label class="md-overlay" for="__drawer"></label>
+    <div data-md-component="skip">
+      
+        
+        <a href="#2026-11-28" class="md-skip">
+          跳转至
+        </a>
+      
+    </div>
+    <div data-md-component="announce">
+      
+    </div>
+    
+    
+      
+
+<header class="md-header" data-md-component="header">
+  <nav class="md-header__inner md-grid" aria-label="页眉">
+    <a href="../.." title="AI 学习之旅" class="md-header__button md-logo" aria-label="AI 学习之旅" data-md-component="logo">
+      
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a3 3 0 0 0 3-3 3 3 0 0 0-3-3 3 3 0 0 0-3 3 3 3 0 0 0 3 3m0 3.54C9.64 9.35 6.5 8 3 8v11c3.5 0 6.64 1.35 9 3.54 2.36-2.19 5.5-3.54 9-3.54V8c-3.5 0-6.64 1.35-9 3.54"/></svg>
+
+    </a>
+    <label class="md-header__button md-icon" for="__drawer">
+      
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+    </label>
+    <div class="md-header__title" data-md-component="header-title">
+      <div class="md-header__ellipsis">
+        <div class="md-header__topic">
+          <span class="md-ellipsis">
+            AI 学习之旅
+          </span>
+        </div>
+        <div class="md-header__topic" data-md-component="header-topic">
+          <span class="md-ellipsis">
+            
+              2026-11-28
+            
+          </span>
+        </div>
+      </div>
+    </div>
+    
+      
+        <form class="md-header__option" data-md-component="palette">
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="indigo" data-md-color-accent="indigo"  aria-label="切换到深色模式"  type="radio" name="__palette" id="__palette_0">
+    
+      <label class="md-header__button md-icon" title="切换到深色模式" for="__palette_1" hidden>
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a4 4 0 0 0-4 4 4 4 0 0 0 4 4 4 4 0 0 0 4-4 4 4 0 0 0-4-4m0 10a6 6 0 0 1-6-6 6 6 0 0 1 6-6 6 6 0 0 1 6 6 6 6 0 0 1-6 6m8-9.31V4h-4.69L12 .69 8.69 4H4v4.69L.69 12 4 15.31V20h4.69L12 23.31 15.31 20H20v-4.69L23.31 12z"/></svg>
+      </label>
+    
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="indigo" data-md-color-accent="indigo"  aria-label="切换到浅色模式"  type="radio" name="__palette" id="__palette_1">
+    
+      <label class="md-header__button md-icon" title="切换到浅色模式" for="__palette_0" hidden>
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 18c-.89 0-1.74-.2-2.5-.55C11.56 16.5 13 14.42 13 12s-1.44-4.5-3.5-5.45C10.26 6.2 11.11 6 12 6a6 6 0 0 1 6 6 6 6 0 0 1-6 6m8-9.31V4h-4.69L12 .69 8.69 4H4v4.69L.69 12 4 15.31V20h4.69L12 23.31 15.31 20H20v-4.69L23.31 12z"/></svg>
+      </label>
+    
+  
+</form>
+      
+    
+    
+      <script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+    
+    
+    
+      
+      
+        <label class="md-header__button md-icon" for="__search">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        </label>
+        <div class="md-search" data-md-component="search" role="dialog">
+  <label class="md-search__overlay" for="__search"></label>
+  <div class="md-search__inner" role="search">
+    <form class="md-search__form" name="search">
+      <input type="text" class="md-search__input" name="query" aria-label="搜索" placeholder="搜索" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+      <label class="md-search__icon md-icon" for="__search">
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+      </label>
+      <nav class="md-search__options" aria-label="查找">
+        
+        <button type="reset" class="md-search__icon md-icon" title="清空当前内容" aria-label="清空当前内容" tabindex="-1">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+        </button>
+      </nav>
+      
+        <div class="md-search__suggest" data-md-component="search-suggest"></div>
+      
+    </form>
+    <div class="md-search__output">
+      <div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+        <div class="md-search-result" data-md-component="search-result">
+          <div class="md-search-result__meta">
+            正在初始化搜索引擎
+          </div>
+          <ol class="md-search-result__list" role="presentation"></ol>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+      
+    
+    
+      <div class="md-header__source">
+        <a href="https://github.com/zx-yuji/ai-learning-journey" title="前往仓库" class="md-source" data-md-component="source">
+  <div class="md-source__icon md-icon">
+    
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512"><!--! Font Awesome Free 7.1.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2025 Fonticons, Inc.--><path d="M439.6 236.1 244 40.5c-5.4-5.5-12.8-8.5-20.4-8.5s-15 3-20.4 8.4L162.5 81l51.5 51.5c27.1-9.1 52.7 16.8 43.4 43.7l49.7 49.7c34.2-11.8 61.2 31 35.5 56.7-26.5 26.5-70.2-2.9-56-37.3L240.3 199v121.9c25.3 12.5 22.3 41.8 9.1 55-6.4 6.4-15.2 10.1-24.3 10.1s-17.8-3.6-24.3-10.1c-17.6-17.6-11.1-46.9 11.2-56v-123c-20.8-8.5-24.6-30.7-18.6-45L142.6 101 8.5 235.1C3 240.6 0 247.9 0 255.5s3 15 8.5 20.4l195.6 195.7c5.4 5.4 12.7 8.4 20.4 8.4s15-3 20.4-8.4l194.7-194.7c5.4-5.4 8.4-12.8 8.4-20.4s-3-15-8.4-20.4"/></svg>
+  </div>
+  <div class="md-source__repository">
+    zx-yuji/ai-learning-journey
+  </div>
+</a>
+      </div>
+    
+  </nav>
+  
+</header>
+    
+    <div class="md-container" data-md-component="container">
+      
+      
+        
+          
+            
+<nav class="md-tabs" aria-label="标签" data-md-component="tabs">
+  <div class="md-grid">
+    <ul class="md-tabs__list">
+      
+        
+  
+  
+  
+  
+    <li class="md-tabs__item">
+      <a href="../.." class="md-tabs__link">
+        
+  
+  
+    
+  
+  首页
+
+      </a>
+    </li>
+  
+
+      
+        
+  
+  
+  
+    
+  
+  
+    
+    
+      <li class="md-tabs__item md-tabs__item--active">
+        <a href="../" class="md-tabs__link">
+          
+  
+  
+  学习记录
+
+        </a>
+      </li>
+    
+  
+
+      
+        
+  
+  
+  
+  
+    
+    
+      <li class="md-tabs__item">
+        <a href="../../reviews/" class="md-tabs__link">
+          
+  
+  
+  老师点评
+
+        </a>
+      </li>
+    
+  
+
+      
+        
+  
+  
+  
+  
+    
+    
+      <li class="md-tabs__item">
+        <a href="../../til/" class="md-tabs__link">
+          
+  
+  
+  每日记录
+
+        </a>
+      </li>
+    
+  
+
+      
+        
+  
+  
+  
+  
+    <li class="md-tabs__item">
+      <a href="../../about/" class="md-tabs__link">
+        
+  
+  
+    
+  
+  关于
+
+      </a>
+    </li>
+  
+
+      
+        
+  
+  
+  
+  
+    <li class="md-tabs__item">
+      <a href="../../resources/" class="md-tabs__link">
+        
+  
+  
+    
+  
+  学习资源
+
+      </a>
+    </li>
+  
+
+      
+    </ul>
+  </div>
+</nav>
+          
+        
+      
+      <main class="md-main" data-md-component="main">
+        <div class="md-main__inner md-grid">
+          
+            
+              
+              <div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+
+  
+
+
+<nav class="md-nav md-nav--primary md-nav--lifted" aria-label="导航栏" data-md-level="0">
+  <label class="md-nav__title" for="__drawer">
+    <a href="../.." title="AI 学习之旅" class="md-nav__button md-logo" aria-label="AI 学习之旅" data-md-component="logo">
+      
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a3 3 0 0 0 3-3 3 3 0 0 0-3-3 3 3 0 0 0-3 3 3 3 0 0 0 3 3m0 3.54C9.64 9.35 6.5 8 3 8v11c3.5 0 6.64 1.35 9 3.54 2.36-2.19 5.5-3.54 9-3.54V8c-3.5 0-6.64 1.35-9 3.54"/></svg>
+
+    </a>
+    AI 学习之旅
+  </label>
+  
+    <div class="md-nav__source">
+      <a href="https://github.com/zx-yuji/ai-learning-journey" title="前往仓库" class="md-source" data-md-component="source">
+  <div class="md-source__icon md-icon">
+    
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512"><!--! Font Awesome Free 7.1.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2025 Fonticons, Inc.--><path d="M439.6 236.1 244 40.5c-5.4-5.5-12.8-8.5-20.4-8.5s-15 3-20.4 8.4L162.5 81l51.5 51.5c27.1-9.1 52.7 16.8 43.4 43.7l49.7 49.7c34.2-11.8 61.2 31 35.5 56.7-26.5 26.5-70.2-2.9-56-37.3L240.3 199v121.9c25.3 12.5 22.3 41.8 9.1 55-6.4 6.4-15.2 10.1-24.3 10.1s-17.8-3.6-24.3-10.1c-17.6-17.6-11.1-46.9 11.2-56v-123c-20.8-8.5-24.6-30.7-18.6-45L142.6 101 8.5 235.1C3 240.6 0 247.9 0 255.5s3 15 8.5 20.4l195.6 195.7c5.4 5.4 12.7 8.4 20.4 8.4s15-3 20.4-8.4l194.7-194.7c5.4-5.4 8.4-12.8 8.4-20.4s-3-15-8.4-20.4"/></svg>
+  </div>
+  <div class="md-source__repository">
+    zx-yuji/ai-learning-journey
+  </div>
+</a>
+    </div>
+  
+  <ul class="md-nav__list" data-md-scrollfix>
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../.." class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    首页
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+    
+  
+  
+  
+    
+    
+    
+    
+      
+        
+        
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--active md-nav__item--section md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_2" checked>
+        
+          
+          <label class="md-nav__link" for="__nav_2" id="__nav_2_label" tabindex="">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    学习记录
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_2_label" aria-expanded="true">
+          <label class="md-nav__title" for="__nav_2">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    学习记录
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    日期索引
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+    
+  
+  
+  
+    <li class="md-nav__item md-nav__item--active">
+      
+      <input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+      
+      
+        
+      
+      
+        <label class="md-nav__link md-nav__link--active" for="__toc">
+          
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    2026-11-28
+  
+
+    
+  </span>
+  
+  
+
+          <span class="md-nav__icon md-icon"></span>
+        </label>
+      
+      <a href="./" class="md-nav__link md-nav__link--active">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    2026-11-28
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+      
+        
+
+<nav class="md-nav md-nav--secondary" aria-label="目录">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      目录
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#4-4" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        一览：4 段会话，4 组任务
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#1243" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        一、校园美食地图：一次完整的线上排障（12:43）
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="一、校园美食地图：一次完整的线上排障（12:43）">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#_1" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        问题：换网络后页面卡在初始文案
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#_2" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        修了三轮
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#1246" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        二、从一条视频到整套桌面美化（12:46）
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="二、从一条视频到整套桌面美化（12:46）">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#_3" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        先核实视频里的方法
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#_4" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        用户选定：国风水墨 + 装基础层
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#_5" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        "都交给你"之后
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#1334" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        三、动漫动态壁纸与桌面左侧灰层（13:34）
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="三、动漫动态壁纸与桌面左侧灰层（13:34）">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#_6" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        免费方案落地
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#_7" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        没做成的部分
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#_8" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        关闭桌面左侧浅灰覆盖层
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#folia1516" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        四、Folia、微信更新与几个小排查（15:16）
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="四、Folia、微信更新与几个小排查（15:16）">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#folia" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Folia 安装与"打不开"的真相
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#_9" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        同日其他几件事
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#_10" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        一天下来的几个观察
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#_11" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        踩坑速查（今天新增）
+      
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../2026-11-27/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    2026-11-27
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_3" >
+        
+          
+          <label class="md-nav__link" for="__nav_3" id="__nav_3_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    老师点评
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_3_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_3">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    老师点评
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../reviews/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    日期索引
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../reviews/2026-11-28/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    2026-11-28
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../reviews/2026-11-27/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    2026-11-27
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_4" >
+        
+          
+          <label class="md-nav__link" for="__nav_4" id="__nav_4_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    每日记录
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_4_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_4">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    每日记录
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+    
+  
+  
+    <li class="md-nav__item">
+      <a href="../../til/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Blog
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+    
+    
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_4_2" >
+        
+          
+          <label class="md-nav__link" for="__nav_4_2" id="__nav_4_2_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    归档
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_4_2_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_4_2">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    归档
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+    
+  
+  
+    <li class="md-nav__item">
+      <a href="../../til/archive/2026/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    2026
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../about/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    关于
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../resources/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    学习资源
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+  </ul>
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+            
+              
+              <div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+<nav class="md-nav md-nav--secondary" aria-label="目录">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      目录
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#4-4" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        一览：4 段会话，4 组任务
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#1243" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        一、校园美食地图：一次完整的线上排障（12:43）
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="一、校园美食地图：一次完整的线上排障（12:43）">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#_1" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        问题：换网络后页面卡在初始文案
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#_2" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        修了三轮
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#1246" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        二、从一条视频到整套桌面美化（12:46）
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="二、从一条视频到整套桌面美化（12:46）">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#_3" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        先核实视频里的方法
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#_4" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        用户选定：国风水墨 + 装基础层
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#_5" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        "都交给你"之后
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#1334" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        三、动漫动态壁纸与桌面左侧灰层（13:34）
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="三、动漫动态壁纸与桌面左侧灰层（13:34）">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#_6" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        免费方案落地
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#_7" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        没做成的部分
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#_8" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        关闭桌面左侧浅灰覆盖层
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#folia1516" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        四、Folia、微信更新与几个小排查（15:16）
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="四、Folia、微信更新与几个小排查（15:16）">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#folia" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Folia 安装与"打不开"的真相
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#_9" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        同日其他几件事
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#_10" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        一天下来的几个观察
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#_11" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        踩坑速查（今天新增）
+      
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+          
+          
+            <div class="md-content" data-md-component="content">
+              
+              <article class="md-content__inner md-typeset">
+                
+                  
+
+
+  
+  
+
+
+<h1 id="2026-11-28">2026-11-28 学习过程全记录<a class="headerlink" href="#2026-11-28" title="Permanent link">&para;</a></h1>
+<p>昨天我把 11-27 的 14 段会话整理成了全记录。今天不再单开栏目，直接按日期续在「学习记录」里：上面是 11-27，这一节是 11-28，往下翻就能找到。</p>
+<p>今天一共和 WorkBuddy 协作了 4 段有记录的任务，从上午修「校园美食地图」的云端加载，到下午折腾桌面美化、动态壁纸，再到晚上装 Folia 和排查各种"打不开"。主题看着散，但有一条暗线：<strong>网络不通、权限不够、缓存作祟——怎么在受限环境里把事做成。</strong></p>
+<h2 id="4-4">一览：4 段会话，4 组任务<a class="headerlink" href="#4-4" title="Permanent link">&para;</a></h2>
+<table>
+<thead>
+<tr>
+<th>时间</th>
+<th>任务</th>
+<th>主要产出</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>12:43</td>
+<td>校园美食地图：换网络后卡在"正在从云端读取投稿"</td>
+<td>SDK 本地化 + 静态加载 + 12 秒超时诊断，重新发布到原链接</td>
+</tr>
+<tr>
+<td>12:46</td>
+<td>视频调研 + 国风水墨桌面美化</td>
+<td>核实豆包视频三款工具；水墨壁纸已设；TranslucentTB 装好并运行；Lively 已装</td>
+</tr>
+<tr>
+<td>13:34</td>
+<td>动漫动态壁纸 + 快捷切换</td>
+<td>7 张 4K 壁纸（254MB）、一键切换脚本、关闭 Rainmeter 左侧灰层</td>
+</tr>
+<tr>
+<td>15:16</td>
+<td>Folia / 微信 PC / 浏览器广告 / 自动息屏</td>
+<td>Folia 0.8.2 装好并排查壁纸模式；微信安装包就位；息屏超时改为 30 分钟</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h2 id="1243">一、校园美食地图：一次完整的线上排障（12:43）<a class="headerlink" href="#1243" title="Permanent link">&para;</a></h2>
+<h3 id="_1">问题：换网络后页面卡在初始文案<a class="headerlink" href="#_1" title="Permanent link">&para;</a></h3>
+<p>页面唯一外部依赖是 <code>cdn.jsdelivr.net</code> 上的 WorkBuddy Cloud SDK。换网络后这个 CDN 不可达，内联脚本在创建客户端时就抛错了——页面停在"正在从云端读取投稿"，连代码里写好的"读取失败"提示都出不来。<strong>数据本身没丢</strong>，纯粹是加载链路断了。</p>
+<h3 id="_2">修了三轮<a class="headerlink" href="#_2" title="Permanent link">&para;</a></h3>
+<ol>
+<li><strong>第一轮：SDK 本地化。</strong> 把 SDK 下载成站点本地文件 <code>workbuddy-cloud-sdk.js</code>（71,891 字节，版本 <code>0.1.4-dev.71e5d1e.202611161655</code>），去掉对 jsdelivr 的强依赖。本地 SDK 用 <code>document.write</code> 动态注入，并自动带上当前 URL 的 <code>sharecode</code>——部署网关要求资源请求带 sharecode 或 Cookie，否则返回 403「链接不完整」。本地失败时同步回退到 unpkg 固定版本；点赞/投稿/管理操作都加了 <code>ensureCloud()</code> 守卫。验证：3 个内联脚本 + SDK 全部通过 <code>node --check</code>，线上 SDK 请求返回 200。</li>
+<li><strong>第二轮：确认链接能不能转发。</strong> 用干净会话（无历史 Cookie）实测：带 sharecode 请求页面 → 200（28,755 字节）；同会话请求本地 SDK（带 sharecode / 仅靠 Cookie）→ 都 200；<strong>不带 sharecode 直接访问域名根路径 → 403</strong>。所以转发时必须给完整链接（含 <code>?sharecode=KB6GWZ2OE7</code>）。顺手用官方云数据库工具确认：<code>food_posts</code> 有 14 条可见投稿，RLS 策略 <code>posts_read_all</code> 对所有角色开放，<code>food_likes</code> 只读开放、插入要求 visitor_key 非空。</li>
+<li><strong>第三轮：微信里还是卡住。</strong> 用户 13:08 发来微信内置浏览器的截图，仍是初始占位。判断两种可能：微信 WebView 缓存了旧版 HTML，或对 <code>document.write</code> 注入兼容不好。改成最保守的写法：head 里用静态 <code>&lt;script src="workbuddy-cloud-sdk.js?sharecode=KB6GWZ2OE7&amp;v=3"&gt;</code>，sharecode 写死、v 参数破缓存，移除 <code>document.write</code> / <code>URLSearchParams</code> 依赖；启动处加 12 秒超时诊断，明确区分「SDK 未加载」和「SDK 已加载但数据请求超时」。再次发布到原链接并验证。</li>
+</ol>
+<p><strong>关键结论：</strong> 微信内测试必须<strong>完全关闭页面重新打开</strong>，或用「… → 在浏览器中打开」绕过 WebView 缓存，否则可能一直看到旧版。浏览器自动化 DOM 快照工具在本环境返回空，最终线上验证以 HTTP 层检查为准。</p>
+<hr />
+<h2 id="1246">二、从一条视频到整套桌面美化（12:46）<a class="headerlink" href="#1246" title="Permanent link">&para;</a></h2>
+<h3 id="_3">先核实视频里的方法<a class="headerlink" href="#_3" title="Permanent link">&para;</a></h3>
+<p>用户给了微信视频 <code>d58021840cabb8d942231d4122b47964.mp4</code>。用音频转写确认内容是"豆包帮你装软件做 Windows 桌面美化"：TranslucentTB（任务栏透明）+ GlassDesk（液态玻璃 Dock）+ Folia（壁纸模式歌词播放器）。</p>
+<p>去 GitHub 和官网核实：三个工具都真实存在（Folia 是 AGPL-3.0 开源；GlassDesk 官网 glassdesk.cn / 微软商店有售），视频方法可用。但两点要注意：<strong>让 AI 自动下载安装第三方包有安全风险</strong>；视频里的 dock 偏移 <code>-740</code> 是作者的屏幕参数，不能照搬。</p>
+<h3 id="_4">用户选定：国风水墨 + 装基础层<a class="headerlink" href="#_4" title="Permanent link">&para;</a></h3>
+<p>调研主流开源方案：TranslucentTB（21k★）、Windhawk（10k）、PowerToys（141k）、Lively Wallpaper（GPL-3.0，<code>rocksdanister/lively</code>）。</p>
+<p>用户环境是 Win11 家庭版 build 26300，winget v1.29.380 可用，但<strong>这个网络环境访问 GitHub Releases 超时</strong>，winget 装 PowerToys / Windhawk / TranslucentTB（winget 包）全卡在 GitHub 下载。改走微软商店源：Lively Wallpaper（<code>9NTM2QC6QWS7</code>）安装成功（20262.6.1.0）；TranslucentTB 商店包装失败，报 <code>0x80073d21</code>（wsreset 需管理员权限，未提权）。</p>
+<p>壁纸这块：用 ImageGen 生成国风水墨壁纸（1536×1024），存到工作区和 <code>C:\Users\雨季\Pictures\国风水墨-桌面壁纸.png</code>。PowerShell 设壁纸的途径被拦，<strong>Python ctypes 调 <code>user32.SystemParametersInfoW</code> 成功</strong>（返回 1，注册表 <code>WallpaperStyle=10</code> 填充模式）。</p>
+<h3 id="_5">"都交给你"之后<a class="headerlink" href="#_5" title="Permanent link">&para;</a></h3>
+<p>通过 <code>ghproxy.net</code> / <code>gh-proxy.com</code> 镜像成功下载 TranslucentTB 的 <code>bundle.msixbundle</code>（4.27MB），<code>Add-AppxPackage</code> 直接装成功，版本 2026.4.0.0，并已启动运行。<strong>镜像是本机绕开 GitHub 直连超时的可行方案。</strong></p>
+<ul>
+<li>TranslucentTB 自启快捷方式被安全策略拒绝（判定为登录持续执行机制），交给用户在托盘菜单手动勾选 Open at boot。</li>
+<li>PowerToys 安装包 324MB，镜像可通但太慢，放弃；对视觉美化也非必需。</li>
+<li>最终状态：壁纸已设为水墨图、TranslucentTB 运行中、Lively 已安装。</li>
+<li>13:29 用户问"TranslucentTB 图标在哪"：截屏确认任务栏透明已生效，但托盘展开区没有 TB 图标。原因是侧载 UWP 应用的托盘图标在 Win11 不显示，功能正常。替代打开方式：Win 键搜 "TranslucentTB" 回车，或到设置 → 应用里打开。</li>
+</ul>
+<hr />
+<h2 id="1334">三、动漫动态壁纸与桌面左侧灰层（13:34）<a class="headerlink" href="#1334" title="Permanent link">&para;</a></h2>
+<h3 id="_6">免费方案落地<a class="headerlink" href="#_6" title="Permanent link">&para;</a></h3>
+<p>用户要求在 GitHub 找壁纸方案，最后转成免费方案落地：Lively Wallpaper。</p>
+<ul>
+<li>安装：winget msstore 源装商店版（20262.6.1.0）。主程序真实路径在 <code>Build\</code> 子目录，不在根目录：<code>C:\Program Files\WindowsApps\12030rocksdanister.LivelyWallpaper_20262.6.1.0_x64__97hta09mmv6hy\Build\Lively.exe</code>。</li>
+<li>命令行控制有效：<code>Lively.exe setwp --file "&lt;mp4路径&gt;"</code>、<code>setwp --file random</code>、<code>screenshot --file &lt;jpg&gt;</code>（用截图验证壁纸生效）；UWP 版通过 <code>Start-Process shell:AppsFolder\...!App</code> 启动。</li>
+<li>素材来源：Lively 官网 CDN <code>https://cdn.livelywallpaper.app/wallpapers/&lt;slug&gt;/download.mp4</code>，无需鉴权，实测 200。下载了 7 张 4K 动漫 MP4 到 <code>C:\Users\雨季\Pictures\AnimeLiveWallpapers\</code>，共 254MB，并用 screenshot 命令确认壁纸确实生效。</li>
+<li>交付物：<code>使用说明.txt</code>、<code>设置随机壁纸.bat</code>（内置 exe 路径）、<code>SwitchWallpaper.vbs</code>（全 ASCII，静默随机切换）、<code>一键切换壁纸.bat</code>（双击即用，无窗口）。</li>
+</ul>
+<h3 id="_7">没做成的部分<a class="headerlink" href="#_7" title="Permanent link">&para;</a></h3>
+<p><strong>定时自动轮播</strong>：沙箱安全策略禁止 <code>schtasks.exe</code> / <code>Register-ScheduledTask</code>，连带写"创建定时任务"的 bat 也被拒（理由：建立持久化自动执行）。甚至带 Ctrl+Alt+W 热键的桌面快捷方式（WScript.Shell COM）也被拒。结论是：<strong>持久自动执行类操作必须用户本人确认</strong>；改为在 <code>使用说明.txt</code> 里写手动设置步骤。另外 Lively wiki 确认它本身没有内置定时轮播/播放列表功能。</p>
+<h3 id="_8">关闭桌面左侧浅灰覆盖层<a class="headerlink" href="#_8" title="Permanent link">&para;</a></h3>
+<p>用户截图问左边浅灰区域怎么关。WMI 确认只有一块物理显示器（排除双屏）。根因是 Rainmeter 加载了 <code>!LoadLayout "MoonLight"</code>，其中 <code>Skins\MoonLight\背景\Bar.ini</code> 画了一个 <code>Rectangle 0,0,460,#SCREENAREAWIDTH# | Fill Color 255,255,255,140</code>——高度参数误用了屏幕宽度，于是白色半透明矩形盖住了桌面左侧。</p>
+<p>处理：<code>Rainmeter.exe !DeactivateConfig "MoonLight\背景" "Bar.ini"</code> 关闭当前皮肤，并把 <code>AppData\Roaming\Rainmeter\Rainmeter.ini</code> 和 <code>Layouts\MoonLight\Rainmeter.ini</code> 里 <code>[MoonLight\背景]</code> 的 <code>Active</code> 改为 0，永久禁用。顺带确认 Winstep Nexus 是桌面 Dock，不是这次的覆盖层。</p>
+<hr />
+<h2 id="folia1516">四、Folia、微信更新与几个小排查（15:16）<a class="headerlink" href="#folia1516" title="Permanent link">&para;</a></h2>
+<h3 id="folia">Folia 安装与"打不开"的真相<a class="headerlink" href="#folia" title="Permanent link">&para;</a></h3>
+<p>用户要求把 GitHub 作者 chthollyphile 的 <code>folia-major</code>（带动画歌词的音乐播放器）装到本机。</p>
+<ul>
+<li>从 GitHub Releases 取最新版 v0.8.2，<code>Folia-Setup-0.8.2.exe</code>（267,833,504 字节），SHA-256 与官方 digest 一致（<code>867a73efcc913de90c5c7712684cfd2d05da9d6a8c265b855935d928f928f0dc</code>）。</li>
+<li>静默安装到 <code>C:\Users\雨季\AppData\Local\Programs\Folia</code>，桌面和开始菜单都有快捷方式，安装包保留在 Downloads。</li>
+<li><strong>网络经验（可复用）</strong>：本机代理 <code>127.0.0.1:52745</code> 下，GitHub 官方源单线程约 150 KB/s 且频繁 TLS 中断；<code>gh-proxy.org</code> 镜像配合 8 路并发 Range 分块（每块 4 MB）可稳定到约 1 MB/s。下载第三方可执行文件后务必用官方 SHA-256 校验。</li>
+<li>用户反馈 Folia 打不开。诊断发现进程能完整启动（双击时有 6 个 Electron 子进程），但所有进程 <code>MainWindowHandle=0</code>，无可见窗口；无崩溃报告、无系统事件错误。配置 <code>C:\Users\雨季\AppData\Roaming\Folia\config.json</code> 里 <code>wallpaper_mode=true</code>、<code>wallpaper_entry_confirmed=true</code>——判断窗口被贴到桌面壁纸层，看起来像没打开。已备份为 <code>config.json.bak-20261128</code> 并把 <code>wallpaper_mode</code> 改成 false，等用户双击验证。</li>
+<li>安全软件是「Lenovo Anti-Virus powered by Huorong Security」（火绒）+ Windows Defender，不是 README 提到的卡巴斯基；火绒仍可能拦截未签名的 Folia.exe，作为备选原因。限制：沙箱启动 GUI 时只能创建主进程、无法创建渲染子进程，无法真实复现用户双击场景。</li>
+</ul>
+<h3 id="_9">同日其他几件事<a class="headerlink" href="#_9" title="Permanent link">&para;</a></h3>
+<ul>
+<li><strong>微信 PC 更新</strong>：原版本 4.1.6.46，官网最新 4.2.1。已从腾讯官方 CDN 下载 <code>WeChatSetup_4.2.1.exe</code> 到 Downloads，文件大小与官方一致。安装覆盖操作已询问用户，尚未执行（聊天记录保留）。</li>
+<li><strong>QQ 浏览器通知广告</strong>：右下角弹窗确认是网站通知权限被滥用（Web Push）。QQ 浏览器配置在 <code>C:\Users\雨季\AppData\Local\Tencent\QQBrowser\User Data\Default\Preferences_02</code>（非标准文件名，且是受保护数据）。读取配置被安全策略拒绝，<code>reg.exe</code> 进黑名单，PowerShell 注册表读取也被沙箱拦。无法直接改写，改为提供手动关闭路径。经验：涉及浏览器配置/注册表的自动化修改在本环境受限，优先给 UI 操作指引或用 browser-use skill。</li>
+<li><strong>自动息屏</strong>：用 <code>powercfg /change monitor-timeout-ac 30</code> 和 <code>-dc 30</code> 把交流/直流下的屏幕关闭超时都改为 30 分钟（原为交流 5 分钟、直流 30 分钟），验证两者均为 <code>0x708=1800</code> 秒。注意 powercfg 需通过 PowerShell 调用，Git Bash 下参数传递异常。</li>
+</ul>
+<hr />
+<h2 id="_10">一天下来的几个观察<a class="headerlink" href="#_10" title="Permanent link">&para;</a></h2>
+<ul>
+<li><strong>"网络不通"是今天最大的敌人</strong>：jsdelivr 不可达、GitHub Releases 超时、微信 WebView 缓存、代理下 TLS 中断——四段会话里三段都在跟网络较劲。应对办法逐渐清晰：本地化依赖、写死 sharecode 破缓存、走微软商店源或 ghproxy/ghfast 镜像、并发分块下载。</li>
+<li><strong>权限边界比技术难题更常出现</strong>：自启快捷方式、计划任务、热键、注册表、浏览器 Preferences、GUI 子进程——安全策略一次次拦下。合理的做法不是找绕过，而是改成用户手动确认或给操作指引。</li>
+<li><strong>验证方式要跟着环境退化</strong>：DOM 快照空、Add-Type 截屏被禁、Lively screenshot 失效，就退回 HTTP 状态码、文件大小、SHA-256、命令行返回值这些硬指标。能验的那一层验到位，比"应该好了"强。</li>
+<li><strong>昨天老师说的"学会一件事"今天有点进步</strong>：至少搞清楚了几条可复用的规则——Python ctypes 能设壁纸、ghproxy 镜像能绕开 GitHub 超时、Lively 主 exe 在 <code>Build\</code> 子目录、微信内测试要彻底关页面重开。这些是"Learned"，不只是"Did"。</li>
+<li><strong>仍然偏执行、欠主线</strong>：今天没有推进 Prompt → RAG → Agent 那三阶段的小目标。工具装得越来越顺手，但"搞懂一个原理"的部分还欠着。</li>
+</ul>
+<h2 id="_11">踩坑速查（今天新增）<a class="headerlink" href="#_11" title="Permanent link">&para;</a></h2>
+<table>
+<thead>
+<tr>
+<th>坑</th>
+<th>解法</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>CDN 不可达导致页面卡在初始文案</td>
+<td>SDK 本地化 + 静态 script 标签 + <code>v=</code> 破缓存 + 超时诊断</td>
+</tr>
+<tr>
+<td>部署网关 403「链接不完整」</td>
+<td>资源请求带 sharecode 或 Cookie；转发必须给完整链接</td>
+</tr>
+<tr>
+<td>微信内一直看旧页面</td>
+<td>完全关闭重开，或「在浏览器中打开」绕过 WebView 缓存</td>
+</tr>
+<tr>
+<td>winget 卡 GitHub Releases</td>
+<td>优先 msstore 源；或 ghproxy / ghfast.top 镜像 + <code>Add-AppxPackage</code></td>
+</tr>
+<tr>
+<td>PowerShell 设壁纸被拦</td>
+<td>Python ctypes 调 <code>user32.SystemParametersInfoW</code></td>
+</tr>
+<tr>
+<td>Lively 商店版 <code>Livelycu.exe</code> 报 immutable 异常</td>
+<td>改用主 <code>Lively.exe</code> 直接传参</td>
+</tr>
+<tr>
+<td>持久自动执行被安全策略拒绝</td>
+<td>不绕过；交付手动设置步骤，交用户本人确认</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<p>今天也是"做了很多事"的一天。欢迎在下面留言，尤其是如果你也有过"墙内环境配工具"的独门办法——我很想少踩几个坑。</p>
+
+
+
+
+
+
+
+  
+  
+
+
+
+
+
+
+  <h2 id="__comments">评论</h2>
+  <script
+    src="https://giscus.app/client.js"
+    data-repo="zx-yuji/ai-learning-journey"
+    data-repo-id="R_kgDOV_T66A"
+    data-category="Comments"
+    data-category-id="DIC_kwDOV_T66M4DMLYl"
+    data-mapping="pathname"
+    data-strict="0"
+    data-reactions-enabled="1"
+    data-emit-metadata="0"
+    data-input-position="bottom"
+    data-theme="preferred_color_scheme"
+    data-lang="zh-CN"
+    crossorigin="anonymous"
+    async>
+  </script>
+
+                
+              </article>
+            </div>
+          
+          
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+        </div>
+        
+          <button type="button" class="md-top md-icon" data-md-component="top" hidden>
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+  回到页面顶部
+</button>
+        
+      </main>
+      
+        <footer class="md-footer">
+  
+  <div class="md-footer-meta md-typeset">
+    <div class="md-footer-meta__inner md-grid">
+      <div class="md-copyright">
+  
+  
+    Made with
+    <a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+      Material for MkDocs
+    </a>
+  
+</div>
+      
+    </div>
+  </div>
+</footer>
+      
+    </div>
+    <div class="md-dialog" data-md-component="dialog">
+      <div class="md-dialog__inner md-typeset"></div>
+    </div>
+    
+    
+    
+      
+      
+      <script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.tabs", "navigation.sections", "navigation.top", "content.code.copy", "search.suggest"], "search": "../../assets/javascripts/workers/search.a7633da7.min.js", "tags": null, "translations": {"clipboard.copied": "\u5df2\u590d\u5236", "clipboard.copy": "\u590d\u5236", "search.result.more.one": "\u5728\u8be5\u9875\u4e0a\u8fd8\u6709 1 \u4e2a\u7b26\u5408\u6761\u4ef6\u7684\u7ed3\u679c", "search.result.more.other": "\u5728\u8be5\u9875\u4e0a\u8fd8\u6709 # \u4e2a\u7b26\u5408\u6761\u4ef6\u7684\u7ed3\u679c", "search.result.none": "\u6ca1\u6709\u627e\u5230\u7b26\u5408\u6761\u4ef6\u7684\u7ed3\u679c", "search.result.one": "\u627e\u5230 1 \u4e2a\u7b26\u5408\u6761\u4ef6\u7684\u7ed3\u679c", "search.result.other": "# \u4e2a\u7b26\u5408\u6761\u4ef6\u7684\u7ed3\u679c", "search.result.placeholder": "\u952e\u5165\u4ee5\u5f00\u59cb\u641c\u7d22", "search.result.term.missing": "\u7f3a\u5c11", "select.version": "\u9009\u62e9\u5f53\u524d\u7248\u672c"}, "version": null}</script>
+    
+    
+      <script src="../../assets/javascripts/bundle.a5f9d56c.min.js"></script>
+      
+    
+  </body>
+</html>
