@@ -26,6 +26,8 @@ ai-learning-journey/
 │   ├── reviews/                    # 老师点评：同样按日期分
 │   │   ├── index.md
 │   │   └── 2026-11-28.md
+│   ├── insights/                   # 我的心得：自己的想法与判断
+│   │   └── index.md
 │   └── til/
 │       └── posts/                 # 你的 TIL 笔记都放这里
 │           ├── .meta.yml          # 让所有文章自动开启评论

@@ -15,6 +15,7 @@ Hi，我是 yuji。这里记录我从零开始接触 AI 的过程——学到的
 
 - **[学习记录](records/index.md)** — 点日期看当天全记录：[11-28](records/2026-11-28.md) · [11-27](records/2026-11-27.md)
 - **[老师点评](reviews/index.md)** — 点日期看当天诊断：[11-28](reviews/2026-11-28.md) · [11-27](reviews/2026-11-27.md)
+- **[我的心得](insights/index.md)** — 我自己的想法、判断和突然想明白的事
 - **[每日记录](til/index.md)** — 按时间线排列的 TIL（Today I Learned）笔记
 - **[学习资源](resources.md)** — 我在用的路线图和资料
 - **[关于我](about.md)** — 我为什么学 AI，以及当前在学什么

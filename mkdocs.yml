@@ -55,6 +55,7 @@ nav:
       - 日期索引: reviews/index.md
       - "2026-11-28": reviews/2026-11-28.md
       - "2026-11-27": reviews/2026-11-27.md
+  - 我的心得: insights/index.md
   - 每日记录:
       - TIL 索引: til/index.md
   - 关于: about.md
