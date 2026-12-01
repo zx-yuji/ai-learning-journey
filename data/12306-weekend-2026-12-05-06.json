@@ -1,0 +1,522 @@
+{
+  "source": "12306 官方余票查询接口（经 WorkBuddy MCP 12306-mcp）",
+  "queried_at": "2026-12-01T16:28:23+08:00",
+  "route": "长春 ⇄ 九江（直达）",
+  "note": "吉林站无直达；长春站有直达普速列车。价格与余票为查询时刻快照。",
+  "trips": [
+    {
+      "date": "2026-12-05",
+      "from": "长春",
+      "to": "九江",
+      "trains": [
+        {
+          "train_no": "0h0000V97601",
+          "start_date": "2026-12-04",
+          "arrive_date": "2026-12-05",
+          "start_train_code": "V976",
+          "start_time": "00:54",
+          "arrive_time": "08:09",
+          "lishi": "31:15",
+          "from_station": "长春",
+          "to_station": "九江",
+          "from_station_telecode": "CCT",
+          "to_station_telecode": "JJG",
+          "prices": [
+            {
+              "seat_name": "硬卧",
+              "short": "yw",
+              "seat_type_code": "3",
+              "num": "20",
+              "price": 426,
+              "discount": null
+            },
+            {
+              "seat_name": "软卧",
+              "short": "rw",
+              "seat_type_code": "4",
+              "num": "无",
+              "price": 673,
+              "discount": null
+            },
+            {
+              "seat_name": "硬座",
+              "short": "yz",
+              "seat_type_code": "1",
+              "num": "19",
+              "price": 251,
+              "discount": null
+            },
+            {
+              "seat_name": "无座",
+              "short": "wz",
+              "seat_type_code": "W",
+              "num": "无",
+              "price": 251,
+              "discount": null
+            }
+          ],
+          "dw_flag": [
+            "支持选铺"
+          ]
+        },
+        {
+          "train_no": "110000Z39809",
+          "start_date": "2026-12-05",
+          "arrive_date": "2026-12-06",
+          "start_train_code": "Z398",
+          "start_time": "10:00",
+          "arrive_time": "08:43",
+          "lishi": "22:43",
+          "from_station": "长春",
+          "to_station": "九江",
+          "from_station_telecode": "CCT",
+          "to_station_telecode": "JJG",
+          "prices": [
+            {
+              "seat_name": "硬座",
+              "short": "yz",
+              "seat_type_code": "1",
+              "num": "12",
+              "price": 251,
+              "discount": null
+            },
+            {
+              "seat_name": "软卧",
+              "short": "rw",
+              "seat_type_code": "4",
+              "num": "6",
+              "price": 673,
+              "discount": null
+            },
+            {
+              "seat_name": "硬卧",
+              "short": "yw",
+              "seat_type_code": "3",
+              "num": "11",
+              "price": 426,
+              "discount": null
+            },
+            {
+              "seat_name": "无座",
+              "short": "wz",
+              "seat_type_code": "W",
+              "num": "有",
+              "price": 251,
+              "discount": null
+            }
+          ],
+          "dw_flag": [
+            "支持选铺"
+          ]
+        },
+        {
+          "train_no": "110000Z1020H",
+          "start_date": "2026-12-05",
+          "arrive_date": "2026-12-06",
+          "start_train_code": "Z102",
+          "start_time": "15:40",
+          "arrive_time": "12:55",
+          "lishi": "21:15",
+          "from_station": "长春",
+          "to_station": "九江",
+          "from_station_telecode": "CCT",
+          "to_station_telecode": "JJG",
+          "prices": [
+            {
+              "seat_name": "硬座",
+              "short": "yz",
+              "seat_type_code": "1",
+              "num": "有",
+              "price": 251,
+              "discount": null
+            },
+            {
+              "seat_name": "软卧",
+              "short": "rw",
+              "seat_type_code": "4",
+              "num": "19",
+              "price": 673,
+              "discount": null
+            },
+            {
+              "seat_name": "硬卧",
+              "short": "yw",
+              "seat_type_code": "3",
+              "num": "有",
+              "price": 426,
+              "discount": null
+            },
+            {
+              "seat_name": "无座",
+              "short": "wz",
+              "seat_type_code": "W",
+              "num": "有",
+              "price": 251,
+              "discount": null
+            }
+          ],
+          "dw_flag": [
+            "支持选铺"
+          ]
+        },
+        {
+          "train_no": "110000Z3840J",
+          "start_date": "2026-12-05",
+          "arrive_date": "2026-12-06",
+          "start_train_code": "Z384",
+          "start_time": "16:53",
+          "arrive_time": "15:02",
+          "lishi": "22:09",
+          "from_station": "长春",
+          "to_station": "九江",
+          "from_station_telecode": "CCT",
+          "to_station_telecode": "JJG",
+          "prices": [
+            {
+              "seat_name": "硬座",
+              "short": "yz",
+              "seat_type_code": "1",
+              "num": "有",
+              "price": 251,
+              "discount": null
+            },
+            {
+              "seat_name": "软卧",
+              "short": "rw",
+              "seat_type_code": "4",
+              "num": "无",
+              "price": 673,
+              "discount": null
+            },
+            {
+              "seat_name": "硬卧",
+              "short": "yw",
+              "seat_type_code": "3",
+              "num": "有",
+              "price": 426,
+              "discount": null
+            },
+            {
+              "seat_name": "无座",
+              "short": "wz",
+              "seat_type_code": "W",
+              "num": "有",
+              "price": 251,
+              "discount": null
+            }
+          ],
+          "dw_flag": [
+            "支持选铺"
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2026-12-06",
+      "from": "九江",
+      "to": "长春",
+      "trains": [
+        {
+          "train_no": "650000N22700",
+          "start_date": "2026-12-05",
+          "arrive_date": "2026-12-06",
+          "start_train_code": "N226",
+          "start_time": "06:42",
+          "arrive_time": "11:47",
+          "lishi": "29:05",
+          "from_station": "九江",
+          "to_station": "长春",
+          "from_station_telecode": "JJG",
+          "to_station_telecode": "CCT",
+          "prices": [
+            {
+              "seat_name": "硬座",
+              "short": "yz",
+              "seat_type_code": "1",
+              "num": "1",
+              "price": 251,
+              "discount": null
+            },
+            {
+              "seat_name": "硬卧",
+              "short": "yw",
+              "seat_type_code": "3",
+              "num": "无",
+              "price": 426,
+              "discount": null
+            },
+            {
+              "seat_name": "软卧",
+              "short": "rw",
+              "seat_type_code": "4",
+              "num": "无",
+              "price": 673,
+              "discount": null
+            },
+            {
+              "seat_name": "无座",
+              "short": "wz",
+              "seat_type_code": "W",
+              "num": "无",
+              "price": 251,
+              "discount": null
+            }
+          ],
+          "dw_flag": [
+            "支持选铺"
+          ]
+        },
+        {
+          "train_no": "6b0000Z3860I",
+          "start_date": "2026-12-05",
+          "arrive_date": "2026-12-06",
+          "start_train_code": "Z386",
+          "start_time": "12:18",
+          "arrive_time": "11:55",
+          "lishi": "23:37",
+          "from_station": "九江",
+          "to_station": "长春",
+          "from_station_telecode": "JJG",
+          "to_station_telecode": "CCT",
+          "prices": [
+            {
+              "seat_name": "硬座",
+              "short": "yz",
+              "seat_type_code": "1",
+              "num": "无",
+              "price": 251,
+              "discount": null
+            },
+            {
+              "seat_name": "硬卧",
+              "short": "yw",
+              "seat_type_code": "3",
+              "num": "16",
+              "price": 426,
+              "discount": null
+            },
+            {
+              "seat_name": "软卧",
+              "short": "rw",
+              "seat_type_code": "4",
+              "num": "2",
+              "price": 673,
+              "discount": null
+            },
+            {
+              "seat_name": "无座",
+              "short": "wz",
+              "seat_type_code": "W",
+              "num": "无",
+              "price": 251,
+              "discount": null
+            }
+          ],
+          "dw_flag": [
+            "支持选铺"
+          ]
+        },
+        {
+          "train_no": "5n0000Z1040G",
+          "start_date": "2026-12-06",
+          "arrive_date": "2026-12-07",
+          "start_train_code": "Z104",
+          "start_time": "16:02",
+          "arrive_time": "12:37",
+          "lishi": "20:35",
+          "from_station": "九江",
+          "to_station": "长春",
+          "from_station_telecode": "JJG",
+          "to_station_telecode": "CCT",
+          "prices": [
+            {
+              "seat_name": "硬座",
+              "short": "yz",
+              "seat_type_code": "1",
+              "num": "有",
+              "price": 251,
+              "discount": null
+            },
+            {
+              "seat_name": "软卧",
+              "short": "rw",
+              "seat_type_code": "4",
+              "num": "1",
+              "price": 673,
+              "discount": null
+            },
+            {
+              "seat_name": "硬卧",
+              "short": "yw",
+              "seat_type_code": "3",
+              "num": "有",
+              "price": 426,
+              "discount": null
+            },
+            {
+              "seat_name": "无座",
+              "short": "wz",
+              "seat_type_code": "W",
+              "num": "有",
+              "price": 251,
+              "discount": null
+            }
+          ],
+          "dw_flag": [
+            "支持选铺"
+          ]
+        },
+        {
+          "train_no": "6b0000Z1120U",
+          "start_date": "2026-12-05",
+          "arrive_date": "2026-12-06",
+          "start_train_code": "Z112",
+          "start_time": "18:19",
+          "arrive_time": "15:23",
+          "lishi": "21:04",
+          "from_station": "九江",
+          "to_station": "长春",
+          "from_station_telecode": "JJG",
+          "to_station_telecode": "CCT",
+          "prices": [
+            {
+              "seat_name": "硬座",
+              "short": "yz",
+              "seat_type_code": "1",
+              "num": "无",
+              "price": 251,
+              "discount": null
+            },
+            {
+              "seat_name": "软卧",
+              "short": "rw",
+              "seat_type_code": "4",
+              "num": "无",
+              "price": 673,
+              "discount": null
+            },
+            {
+              "seat_name": "硬卧",
+              "short": "yw",
+              "seat_type_code": "3",
+              "num": "无",
+              "price": 426,
+              "discount": null
+            },
+            {
+              "seat_name": "无座",
+              "short": "wz",
+              "seat_type_code": "W",
+              "num": "无",
+              "price": 251,
+              "discount": null
+            }
+          ],
+          "dw_flag": [
+            "支持选铺"
+          ]
+        },
+        {
+          "train_no": "5n0000V97400",
+          "start_date": "2026-12-06",
+          "arrive_date": "2026-12-08",
+          "start_train_code": "V974",
+          "start_time": "19:38",
+          "arrive_time": "03:59",
+          "lishi": "32:21",
+          "from_station": "九江",
+          "to_station": "长春",
+          "from_station_telecode": "JJG",
+          "to_station_telecode": "CCT",
+          "prices": [
+            {
+              "seat_name": "硬卧",
+              "short": "yw",
+              "seat_type_code": "3",
+              "num": "有",
+              "price": 426,
+              "discount": null
+            },
+            {
+              "seat_name": "软卧",
+              "short": "rw",
+              "seat_type_code": "4",
+              "num": "无",
+              "price": 673,
+              "discount": null
+            },
+            {
+              "seat_name": "硬座",
+              "short": "yz",
+              "seat_type_code": "1",
+              "num": "有",
+              "price": 251,
+              "discount": null
+            },
+            {
+              "seat_name": "无座",
+              "short": "wz",
+              "seat_type_code": "W",
+              "num": "有",
+              "price": 251,
+              "discount": null
+            }
+          ],
+          "dw_flag": [
+            "支持选铺"
+          ]
+        },
+        {
+          "train_no": "710000Z39607",
+          "start_date": "2026-12-06",
+          "arrive_date": "2026-12-07",
+          "start_train_code": "Z396",
+          "start_time": "23:09",
+          "arrive_time": "22:25",
+          "lishi": "23:16",
+          "from_station": "九江",
+          "to_station": "长春",
+          "from_station_telecode": "JJG",
+          "to_station_telecode": "CCT",
+          "prices": [
+            {
+              "seat_name": "硬座",
+              "short": "yz",
+              "seat_type_code": "1",
+              "num": "有",
+              "price": 251,
+              "discount": null
+            },
+            {
+              "seat_name": "软卧",
+              "short": "rw",
+              "seat_type_code": "4",
+              "num": "2",
+              "price": 673,
+              "discount": null
+            },
+            {
+              "seat_name": "硬卧",
+              "short": "yw",
+              "seat_type_code": "3",
+              "num": "有",
+              "price": 426,
+              "discount": null
+            },
+            {
+              "seat_name": "无座",
+              "short": "wz",
+              "seat_type_code": "W",
+              "num": "有",
+              "price": 251,
+              "discount": null
+            }
+          ],
+          "dw_flag": [
+            "支持选铺"
+          ]
+        }
+      ]
+    }
+  ]
+}
