@@ -1,0 +1,2143 @@
+
+<!doctype html>
+<html lang="zh" class="no-js">
+  <head>
+    
+      <meta charset="utf-8">
+      <meta name="viewport" content="width=device-width,initial-scale=1">
+      
+        <meta name="description" content="记录我从零开始学习 AI 的经历、踩坑与收获">
+      
+      
+      
+        <link rel="canonical" href="https://zx-yuji.github.io/ai-learning-journey/records/2026-12-02/">
+      
+      
+        <link rel="prev" href="../">
+      
+      
+        <link rel="next" href="../2026-12-01/">
+      
+      
+        
+      
+      
+      <link rel="icon" href="../../assets/images/favicon.png">
+      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.8.2">
+    
+    
+      
+        <title>2026-12-02 - AI 学习之旅</title>
+      
+    
+    
+      <link rel="stylesheet" href="../../assets/stylesheets/main.57a0d79d.min.css">
+      
+        
+        <link rel="stylesheet" href="../../assets/stylesheets/palette.fb2fffe2.min.css">
+      
+      
+
+
+    
+    
+      
+    
+    
+      
+        
+        
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Roboto:300,300i,400,400i,700,700i%7CRoboto+Mono:400,400i,700,700i&display=fallback">
+        <style>:root{--md-text-font:"Roboto";--md-code-font:"Roboto Mono"}</style>
+      
+    
+    
+    <script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+    
+      
+
+    
+    
+  </head>
+  
+  
+    
+    
+      
+    
+    
+    
+    
+    <body dir="ltr" data-md-color-scheme="default" data-md-color-primary="indigo" data-md-color-accent="indigo">
+  
+    
+    <input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+    <input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+    <label class="md-overlay" for="__drawer"></label>
+    <div data-md-component="skip">
+      
+        
+        <a href="#2026-12-02" class="md-skip">
+          跳转至
+        </a>
+      
+    </div>
+    <div data-md-component="announce">
+      
+    </div>
+    
+    
+      
+
+<header class="md-header" data-md-component="header">
+  <nav class="md-header__inner md-grid" aria-label="页眉">
+    <a href="../.." title="AI 学习之旅" class="md-header__button md-logo" aria-label="AI 学习之旅" data-md-component="logo">
+      
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a3 3 0 0 0 3-3 3 3 0 0 0-3-3 3 3 0 0 0-3 3 3 3 0 0 0 3 3m0 3.54C9.64 9.35 6.5 8 3 8v11c3.5 0 6.64 1.35 9 3.54 2.36-2.19 5.5-3.54 9-3.54V8c-3.5 0-6.64 1.35-9 3.54"/></svg>
+
+    </a>
+    <label class="md-header__button md-icon" for="__drawer">
+      
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+    </label>
+    <div class="md-header__title" data-md-component="header-title">
+      <div class="md-header__ellipsis">
+        <div class="md-header__topic">
+          <span class="md-ellipsis">
+            AI 学习之旅
+          </span>
+        </div>
+        <div class="md-header__topic" data-md-component="header-topic">
+          <span class="md-ellipsis">
+            
+              2026-12-02
+            
+          </span>
+        </div>
+      </div>
+    </div>
+    
+      
+        <form class="md-header__option" data-md-component="palette">
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="indigo" data-md-color-accent="indigo"  aria-label="切换到深色模式"  type="radio" name="__palette" id="__palette_0">
+    
+      <label class="md-header__button md-icon" title="切换到深色模式" for="__palette_1" hidden>
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a4 4 0 0 0-4 4 4 4 0 0 0 4 4 4 4 0 0 0 4-4 4 4 0 0 0-4-4m0 10a6 6 0 0 1-6-6 6 6 0 0 1 6-6 6 6 0 0 1 6 6 6 6 0 0 1-6 6m8-9.31V4h-4.69L12 .69 8.69 4H4v4.69L.69 12 4 15.31V20h4.69L12 23.31 15.31 20H20v-4.69L23.31 12z"/></svg>
+      </label>
+    
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="indigo" data-md-color-accent="indigo"  aria-label="切换到浅色模式"  type="radio" name="__palette" id="__palette_1">
+    
+      <label class="md-header__button md-icon" title="切换到浅色模式" for="__palette_0" hidden>
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 18c-.89 0-1.74-.2-2.5-.55C11.56 16.5 13 14.42 13 12s-1.44-4.5-3.5-5.45C10.26 6.2 11.11 6 12 6a6 6 0 0 1 6 6 6 6 0 0 1-6 6m8-9.31V4h-4.69L12 .69 8.69 4H4v4.69L.69 12 4 15.31V20h4.69L12 23.31 15.31 20H20v-4.69L23.31 12z"/></svg>
+      </label>
+    
+  
+</form>
+      
+    
+    
+      <script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+    
+    
+    
+      
+      
+        <label class="md-header__button md-icon" for="__search">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        </label>
+        <div class="md-search" data-md-component="search" role="dialog">
+  <label class="md-search__overlay" for="__search"></label>
+  <div class="md-search__inner" role="search">
+    <form class="md-search__form" name="search">
+      <input type="text" class="md-search__input" name="query" aria-label="搜索" placeholder="搜索" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+      <label class="md-search__icon md-icon" for="__search">
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+      </label>
+      <nav class="md-search__options" aria-label="查找">
+        
+        <button type="reset" class="md-search__icon md-icon" title="清空当前内容" aria-label="清空当前内容" tabindex="-1">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+        </button>
+      </nav>
+      
+        <div class="md-search__suggest" data-md-component="search-suggest"></div>
+      
+    </form>
+    <div class="md-search__output">
+      <div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+        <div class="md-search-result" data-md-component="search-result">
+          <div class="md-search-result__meta">
+            正在初始化搜索引擎
+          </div>
+          <ol class="md-search-result__list" role="presentation"></ol>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+      
+    
+    
+      <div class="md-header__source">
+        <a href="https://github.com/zx-yuji/ai-learning-journey" title="前往仓库" class="md-source" data-md-component="source">
+  <div class="md-source__icon md-icon">
+    
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512"><!--! Font Awesome Free 7.1.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2025 Fonticons, Inc.--><path d="M439.6 236.1 244 40.5c-5.4-5.5-12.8-8.5-20.4-8.5s-15 3-20.4 8.4L162.5 81l51.5 51.5c27.1-9.1 52.7 16.8 43.4 43.7l49.7 49.7c34.2-11.8 61.2 31 35.5 56.7-26.5 26.5-70.2-2.9-56-37.3L240.3 199v121.9c25.3 12.5 22.3 41.8 9.1 55-6.4 6.4-15.2 10.1-24.3 10.1s-17.8-3.6-24.3-10.1c-17.6-17.6-11.1-46.9 11.2-56v-123c-20.8-8.5-24.6-30.7-18.6-45L142.6 101 8.5 235.1C3 240.6 0 247.9 0 255.5s3 15 8.5 20.4l195.6 195.7c5.4 5.4 12.7 8.4 20.4 8.4s15-3 20.4-8.4l194.7-194.7c5.4-5.4 8.4-12.8 8.4-20.4s-3-15-8.4-20.4"/></svg>
+  </div>
+  <div class="md-source__repository">
+    zx-yuji/ai-learning-journey
+  </div>
+</a>
+      </div>
+    
+  </nav>
+  
+</header>
+    
+    <div class="md-container" data-md-component="container">
+      
+      
+        
+          
+            
+<nav class="md-tabs" aria-label="标签" data-md-component="tabs">
+  <div class="md-grid">
+    <ul class="md-tabs__list">
+      
+        
+  
+  
+  
+  
+    <li class="md-tabs__item">
+      <a href="../.." class="md-tabs__link">
+        
+  
+  
+    
+  
+  首页
+
+      </a>
+    </li>
+  
+
+      
+        
+  
+  
+  
+    
+  
+  
+    
+    
+      <li class="md-tabs__item md-tabs__item--active">
+        <a href="../" class="md-tabs__link">
+          
+  
+  
+  学习记录
+
+        </a>
+      </li>
+    
+  
+
+      
+        
+  
+  
+  
+  
+    
+    
+      <li class="md-tabs__item">
+        <a href="../../reviews/" class="md-tabs__link">
+          
+  
+  
+  老师点评
+
+        </a>
+      </li>
+    
+  
+
+      
+        
+  
+  
+  
+  
+    <li class="md-tabs__item">
+      <a href="../../insights/" class="md-tabs__link">
+        
+  
+  
+    
+  
+  我的心得
+
+      </a>
+    </li>
+  
+
+      
+        
+  
+  
+  
+  
+    
+    
+      <li class="md-tabs__item">
+        <a href="../../homework/week7/" class="md-tabs__link">
+          
+  
+  
+  我的作业
+
+        </a>
+      </li>
+    
+  
+
+      
+        
+  
+  
+  
+  
+    
+    
+      <li class="md-tabs__item">
+        <a href="../../til/" class="md-tabs__link">
+          
+  
+  
+  每日记录
+
+        </a>
+      </li>
+    
+  
+
+      
+        
+  
+  
+  
+  
+    <li class="md-tabs__item">
+      <a href="../../about/" class="md-tabs__link">
+        
+  
+  
+    
+  
+  关于
+
+      </a>
+    </li>
+  
+
+      
+        
+  
+  
+  
+  
+    <li class="md-tabs__item">
+      <a href="../../resources/" class="md-tabs__link">
+        
+  
+  
+    
+  
+  学习资源
+
+      </a>
+    </li>
+  
+
+      
+    </ul>
+  </div>
+</nav>
+          
+        
+      
+      <main class="md-main" data-md-component="main">
+        <div class="md-main__inner md-grid">
+          
+            
+              
+              <div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+
+  
+
+
+<nav class="md-nav md-nav--primary md-nav--lifted" aria-label="导航栏" data-md-level="0">
+  <label class="md-nav__title" for="__drawer">
+    <a href="../.." title="AI 学习之旅" class="md-nav__button md-logo" aria-label="AI 学习之旅" data-md-component="logo">
+      
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a3 3 0 0 0 3-3 3 3 0 0 0-3-3 3 3 0 0 0-3 3 3 3 0 0 0 3 3m0 3.54C9.64 9.35 6.5 8 3 8v11c3.5 0 6.64 1.35 9 3.54 2.36-2.19 5.5-3.54 9-3.54V8c-3.5 0-6.64 1.35-9 3.54"/></svg>
+
+    </a>
+    AI 学习之旅
+  </label>
+  
+    <div class="md-nav__source">
+      <a href="https://github.com/zx-yuji/ai-learning-journey" title="前往仓库" class="md-source" data-md-component="source">
+  <div class="md-source__icon md-icon">
+    
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512"><!--! Font Awesome Free 7.1.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2025 Fonticons, Inc.--><path d="M439.6 236.1 244 40.5c-5.4-5.5-12.8-8.5-20.4-8.5s-15 3-20.4 8.4L162.5 81l51.5 51.5c27.1-9.1 52.7 16.8 43.4 43.7l49.7 49.7c34.2-11.8 61.2 31 35.5 56.7-26.5 26.5-70.2-2.9-56-37.3L240.3 199v121.9c25.3 12.5 22.3 41.8 9.1 55-6.4 6.4-15.2 10.1-24.3 10.1s-17.8-3.6-24.3-10.1c-17.6-17.6-11.1-46.9 11.2-56v-123c-20.8-8.5-24.6-30.7-18.6-45L142.6 101 8.5 235.1C3 240.6 0 247.9 0 255.5s3 15 8.5 20.4l195.6 195.7c5.4 5.4 12.7 8.4 20.4 8.4s15-3 20.4-8.4l194.7-194.7c5.4-5.4 8.4-12.8 8.4-20.4s-3-15-8.4-20.4"/></svg>
+  </div>
+  <div class="md-source__repository">
+    zx-yuji/ai-learning-journey
+  </div>
+</a>
+    </div>
+  
+  <ul class="md-nav__list" data-md-scrollfix>
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../.." class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    首页
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+    
+  
+  
+  
+    
+    
+    
+    
+      
+        
+        
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--active md-nav__item--section md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_2" checked>
+        
+          
+          <label class="md-nav__link" for="__nav_2" id="__nav_2_label" tabindex="">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    学习记录
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_2_label" aria-expanded="true">
+          <label class="md-nav__title" for="__nav_2">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    学习记录
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    日期索引
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+    
+  
+  
+  
+    <li class="md-nav__item md-nav__item--active">
+      
+      <input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+      
+      
+        
+      
+      
+        <label class="md-nav__link md-nav__link--active" for="__toc">
+          
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    2026-12-02
+  
+
+    
+  </span>
+  
+  
+
+          <span class="md-nav__icon md-icon"></span>
+        </label>
+      
+      <a href="./" class="md-nav__link md-nav__link--active">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    2026-12-02
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+      
+        
+
+<nav class="md-nav md-nav--secondary" aria-label="目录">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      目录
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#6-6" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        一览：6 段任务，6 项产出
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#12-01-2200" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        一、第三次定时端到端（12-01 22:00）
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="一、第三次定时端到端（12-01 22:00）">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#_1" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        问题 / 过程 / 结论
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#12-01-2228" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        二、今日心得与"期末周"动机一起发布（12-01 22:28）
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="二、今日心得与&#34;期末周&#34;动机一起发布（12-01 22:28）">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#_2" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        问题 / 过程 / 结论
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#56-12-01-2229" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        三、机械设计第 5、6 讲预生成（12-01 22:29）
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="三、机械设计第 5、6 讲预生成（12-01 22:29）">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#_3" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        问题 / 过程 / 结论
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#12-01-2300" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        四、统计窗口重写（12-01 23:00）
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="四、统计窗口重写（12-01 23:00）">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#_4" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        问题 / 过程 / 结论
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#12-01-2312" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        五、动机改为累积列表 + 授权"改完直接发"（12-01 23:12）
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="五、动机改为累积列表 + 授权&#34;改完直接发&#34;（12-01 23:12）">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#_5" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        问题 / 过程 / 结论
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#openmotion-12-02-13001604" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        六、OpenMotion 视频工具：从调研到出片（12-02 13:00–16:04）
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="六、OpenMotion 视频工具：从调研到出片（12-02 13:00–16:04）">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#_6" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        问题 / 过程 / 结论
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#_7" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        没做成的部分（今天明确放弃 / 待清理）
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#_8" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        一天下来的几个观察
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#_9" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        踩坑速查（今天新增）
+      
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../2026-12-01/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    2026-12-01
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../2026-11-30/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    2026-11-30
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../2026-11-29/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    2026-11-29
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../2026-11-28/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    2026-11-28
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../2026-11-27/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    2026-11-27
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_3" >
+        
+          
+          <label class="md-nav__link" for="__nav_3" id="__nav_3_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    老师点评
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_3_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_3">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    老师点评
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../reviews/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    日期索引
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../reviews/2026-12-02/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    2026-12-02
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../reviews/2026-12-01/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    2026-12-01
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../reviews/2026-11-30/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    2026-11-30
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../reviews/2026-11-29/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    2026-11-29
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../reviews/2026-11-28/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    2026-11-28
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../reviews/2026-11-27/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    2026-11-27
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../insights/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    我的心得
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_5" >
+        
+          
+          <label class="md-nav__link" for="__nav_5" id="__nav_5_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    我的作业
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_5_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_5">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    我的作业
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../homework/week7/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    第七周作业（提交版）
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../homework/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    作业索引
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../homework/2026-12-01-%E5%91%A8%E6%9C%AB%E5%87%BA%E9%80%83%E8%AE%A1%E5%88%92-12306%E7%9C%9F%E5%AE%9E%E8%BD%A6%E7%A5%A8/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    第7课 · 周末出逃计划（12306 真实车票）
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_6" >
+        
+          
+          <label class="md-nav__link" for="__nav_6" id="__nav_6_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    每日记录
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_6_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_6">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    每日记录
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+    
+  
+  
+    <li class="md-nav__item">
+      <a href="../../til/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Blog
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+    
+    
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_6_2" >
+        
+          
+          <label class="md-nav__link" for="__nav_6_2" id="__nav_6_2_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    归档
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_6_2_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_6_2">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    归档
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+    
+  
+  
+    <li class="md-nav__item">
+      <a href="../../til/archive/2026/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    2026
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../about/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    关于
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../resources/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    学习资源
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+  </ul>
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+            
+              
+              <div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+<nav class="md-nav md-nav--secondary" aria-label="目录">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      目录
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#6-6" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        一览：6 段任务，6 项产出
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#12-01-2200" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        一、第三次定时端到端（12-01 22:00）
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="一、第三次定时端到端（12-01 22:00）">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#_1" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        问题 / 过程 / 结论
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#12-01-2228" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        二、今日心得与"期末周"动机一起发布（12-01 22:28）
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="二、今日心得与&#34;期末周&#34;动机一起发布（12-01 22:28）">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#_2" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        问题 / 过程 / 结论
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#56-12-01-2229" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        三、机械设计第 5、6 讲预生成（12-01 22:29）
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="三、机械设计第 5、6 讲预生成（12-01 22:29）">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#_3" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        问题 / 过程 / 结论
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#12-01-2300" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        四、统计窗口重写（12-01 23:00）
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="四、统计窗口重写（12-01 23:00）">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#_4" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        问题 / 过程 / 结论
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#12-01-2312" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        五、动机改为累积列表 + 授权"改完直接发"（12-01 23:12）
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="五、动机改为累积列表 + 授权&#34;改完直接发&#34;（12-01 23:12）">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#_5" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        问题 / 过程 / 结论
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#openmotion-12-02-13001604" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        六、OpenMotion 视频工具：从调研到出片（12-02 13:00–16:04）
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="六、OpenMotion 视频工具：从调研到出片（12-02 13:00–16:04）">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#_6" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        问题 / 过程 / 结论
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#_7" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        没做成的部分（今天明确放弃 / 待清理）
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#_8" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        一天下来的几个观察
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#_9" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        踩坑速查（今天新增）
+      
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+          
+          
+            <div class="md-content" data-md-component="content">
+              
+              <article class="md-content__inner md-typeset">
+                
+                  
+
+
+  
+  
+
+
+<h1 id="2026-12-02">2026-12-02 学习过程全记录<a class="headerlink" href="#2026-12-02" title="Permanent link">&para;</a></h1>
+<p><strong>本次统计窗口：2026-12-01 22:00 至 2026-12-02 22:00。</strong>（跨零点这 24 小时里发生的事都记在这里；12-02 22:00 之后的留给明天那次。）</p>
+<p>今天一共和 WorkBuddy 协作了 6 段有记录的任务：从昨晚 22:00 的定时发布，到心得与动机收尾、窗口规则重写、机械设计两讲预生成，再到白天用整整半天时间死磕"把 OpenMotion 视频工具跑出一条 MP4"。主题看着散，但有一条暗线：<strong>你开始啃真正的硬骨头了——不再是"接个工具做作业"，而是面对一个连官方文档都不准、另一个 AI 都断言"跑不起来"的东西，一层一层把根因挖出来，最后真的出了片。</strong></p>
+<h2 id="6-6">一览：6 段任务，6 项产出<a class="headerlink" href="#6-6" title="Permanent link">&para;</a></h2>
+<table>
+<thead>
+<tr>
+<th>时间</th>
+<th>任务</th>
+<th>主要产出</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>12-01 22:00</td>
+<td>第三次定时端到端（记录/点评/索引/导航/发布）</td>
+<td>commit <code>fcd0ea9</code>，gh-deploy <code>b525677</code>，今晚例外排除 about.md</td>
+</tr>
+<tr>
+<td>12-01 22:28</td>
+<td>今日心得与"期末周"动机一起发布</td>
+<td>commit <code>11399c4</code>，gh-deploy <code>90a8fd6</code></td>
+</tr>
+<tr>
+<td>12-01 22:29</td>
+<td>机械设计第 5、6 讲预生成</td>
+<td><code>0005-齿轮基础.html</code>、<code>0006-齿轮尺寸计算.html</code>，4 张中文 SVG</td>
+</tr>
+<tr>
+<td>12-01 23:00</td>
+<td>统计窗口重写</td>
+<td>自动任务 prompt 更新成功，改为前一天 22:00 → 当天 22:00</td>
+</tr>
+<tr>
+<td>12-01 23:12</td>
+<td>动机改为累积列表 + 授权"改完直接发"</td>
+<td>commit <code>83d4980</code>，gh-deploy <code>d0a51ac</code></td>
+</tr>
+<tr>
+<td>12-02 13:00–16:04</td>
+<td>OpenMotion 视频工具调研→接入→出片</td>
+<td>本地 stdio MCP 打通，导出 <code>OpenMotion-BoltSkills-测试成品.mp4</code>（13MB / 42.967 秒）</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h2 id="12-01-2200">一、第三次定时端到端（12-01 22:00）<a class="headerlink" href="#12-01-2200" title="Permanent link">&para;</a></h2>
+<h3 id="_1">问题 / 过程 / 结论<a class="headerlink" href="#_1" title="Permanent link">&para;</a></h3>
+<ul>
+<li>22:00 自动任务扫三个工作区当天日志（固定工作区、<code>2026-12-01-15-32-03</code>、<code>2026-12-01-16-01-19</code>），判定非空白日，只读别的工作区日志、未修改。</li>
+<li>写 <code>docs/records/2026-12-01.md</code>、<code>docs/reviews/2026-12-01.md</code>；两个 index 表格加 12-01 置顶、11-30 去掉"（最新）"；<code>mkdocs.yml</code> 两组 nav 同步加 12-01；<code>mkdocs build --strict</code> 通过。</li>
+<li><strong>今晚例外（仅 12-01 有效）严格遵守</strong>：发布前备份 <code>docs/about.md</code> 到 <code>/tmp/about.md.backup-2026-12-01-night</code>，用 <code>git show HEAD:docs/about.md &gt; docs/about.md</code> 临时恢复 HEAD 版，只 <code>git add</code> 5 个今日文件；commit <code>fcd0ea9</code>（5 文件 171 行）→ push（<code>55edea7..fcd0ea9</code>）→ gh-deploy（<code>aa2e9de..b525677</code>）全部成功；部署后恢复 about.md 的"期末周"修改版。</li>
+<li>线上 <code>records/2026-12-01/</code>、<code>reviews/2026-12-01/</code> 初次返回 404（GitHub Pages 传播延迟），约 5 秒后均 200 且含当日内容。</li>
+</ul>
+<h2 id="12-01-2228">二、今日心得与"期末周"动机一起发布（12-01 22:28）<a class="headerlink" href="#12-01-2228" title="Permanent link">&para;</a></h2>
+<h3 id="_2">问题 / 过程 / 结论<a class="headerlink" href="#_2" title="Permanent link">&para;</a></h3>
+<ul>
+<li>用户心得原文（原样，未加工）：「我还是没找到明确的路，我喜欢什么就会去试试，我期末周大概还是解决学习问题为主」。</li>
+<li>已双写：① <code>docs/reviews/2026-12-01.md</code> 末尾替换"我打算……"留位；② <code>docs/insights/index.md</code>「按日期」下新增 <code>### 2026-12-01</code>。</li>
+<li>按 15:49 约定把 <code>docs/about.md</code> 一并提交：commit <code>11399c4</code>（3 文件、6 插入 2 删除）→ push 成功 → gh-deploy（<code>b525677..90a8fd6</code>）成功。</li>
+<li>线上加 cache-buster + no-cache 验证：关于页含新动机、不含旧句「AI 利于生活」，心得栏含 12-01 原文，当天点评页含原文，三页均 HTTP 200；首次因缓存延迟显示旧内容，5 秒后复查通过。</li>
+<li>本地 <code>127.0.0.1:8000</code> 当时返回 502（本地预览服务状态），不影响线上验证。</li>
+</ul>
+<h2 id="56-12-01-2229">三、机械设计第 5、6 讲预生成（12-01 22:29）<a class="headerlink" href="#56-12-01-2229" title="Permanent link">&para;</a></h2>
+<h3 id="_3">问题 / 过程 / 结论<a class="headerlink" href="#_3" title="Permanent link">&para;</a></h3>
+<ul>
+<li>用户要"明天的两讲"（12-02 学），按 18 讲规划顺延为第 5 讲齿轮基础、第 6 讲齿轮尺寸计算，均已生成并预览。</li>
+<li>第 5 讲 <code>lessons/0005-齿轮基础.html</code>：三个基本参数（齿数 / 模数 / 压力角 20°）、四个圆（齿顶 &gt; 分度 &gt; 基圆 &gt; 齿根）、啮合条件（模数压力角相等）、传动可分性、重合度 ≥ 1、根切最少 17 齿；配 2 张 SVG（四个圆、啮合条件）。</li>
+<li>第 6 讲 <code>lessons/0006-齿轮尺寸计算.html</code>：核心公式 d=mz、da=m(z+2)、df=m(z−2.5)、db≈0.94d、i=z₂/z₁、a=m(z₁+z₂)/2，配资料计算题第 1、2、4 小题成套解法；配 2 张 SVG（公式表、例题条件与结果）。</li>
+<li>两讲都按用户的教学偏好格式：开头三问目标卡 + 中文 SVG 配图 + 生活化讲解 + 记忆卡 + 4 题小测，全程中文；覆盖习题集填空 28–42、判断 19/20/38。</li>
+<li><strong>进度诚实</strong>：实际学完仍按 2 讲计（无小测证据不写 learning record）；第 3–6 讲均已预生成待学。</li>
+</ul>
+<h2 id="12-01-2300">四、统计窗口重写（12-01 23:00）<a class="headerlink" href="#12-01-2300" title="Permanent link">&para;</a></h2>
+<h3 id="_4">问题 / 过程 / 结论<a class="headerlink" href="#_4" title="Permanent link">&para;</a></h3>
+<ul>
+<li>用户定：每天总结覆盖"前一天 22:00 到当天 22:00"这 24 小时；当天 22:00 之后的工作记到第二天。</li>
+<li>23:03 自动任务 prompt 更新<strong>成功</strong>（这次未被安全机制拦）：运行时读前一天日志 22:00 及之后条目 + 当天日志 22:00 之前条目，合并写进以运行日命名的记录，正文注明窗口；其它工作区同日期日志同样扫，状态 ACTIVE、仍每天 22:00。</li>
+<li>用户级 <code>MEMORY.md</code> 与项目 <code>MEMORY.md</code> 的旧"22:00 后补写当天记录"规则同步替换。</li>
+<li>影响：22:28 心得发布、23:00 这场讨论、23:12 发布，都归到 12-02 这次记录（也就是本页），不再补写 12-01、不再重发。</li>
+</ul>
+<h2 id="12-01-2312">五、动机改为累积列表 + 授权"改完直接发"（12-01 23:12）<a class="headerlink" href="#12-01-2312" title="Permanent link">&para;</a></h2>
+<h3 id="_5">问题 / 过程 / 结论<a class="headerlink" href="#_5" title="Permanent link">&para;</a></h3>
+<ul>
+<li>用户明确："我的动机会越来越多，最开始的 AI 利于生活不用删，有新的动机也可以接着加。"据此把 <code>docs/about.md</code> 的「我为什么学 AI」从单句改为两条累积列表：① AI 利于生活。② 我想用 AI 帮我扛过期末周……（2026-12-01 加）。旧句保留、新句按日期追加。</li>
+<li>改动 commit <code>83d4980</code> → push → gh-deploy <code>d0a51ac</code>，线上关于页验证两条都在（首次缓存延迟，5 秒后复查通过）。</li>
+<li>用户 23:12 授权："以后改完了可以直接发布"——站点改动不再逐次询问，直接 commit → push → gh-deploy + 验证；日志另有排除约定的按约定排除；被安全拦下仍如实告知、不绕过。已写进项目 <code>MEMORY.md</code>。</li>
+</ul>
+<h2 id="openmotion-12-02-13001604">六、OpenMotion 视频工具：从调研到出片（12-02 13:00–16:04）<a class="headerlink" href="#openmotion-12-02-13001604" title="Permanent link">&para;</a></h2>
+<h3 id="_6">问题 / 过程 / 结论<a class="headerlink" href="#_6" title="Permanent link">&para;</a></h3>
+<p>这是今天最重的一段。目标很朴素——"想试试 OpenMotion 视频制作效果"；过程却连翻四座山。</p>
+<p><strong>① 调研与路线选择（13:xx）</strong>
+- GitHub <code>nexu-io/openmotion</code>，Apache-2.0，约 1.4 万星；定位"视频即代码"工作台：用 HTML/CSS/JS 写镜头动效，浏览器渲染 + FFmpeg 导出 MP4，产出可编辑工程，300+ 模板。
+- 官方推荐云端 MCP <code>https://motion.open-design.ai/mcp</code>（OAuth 2.1 或 PAT），服务端点实测可达（未授权返回 UNAUTHORIZED，符合预期）。
+- 本机环境：Node 22.22.2 / npm 10.9.7 / Edge 有，FFmpeg 未装；<code>~/.workbuddy/mcp.json</code> 当时只有 12306-mcp。</p>
+<p><strong>② 云端 MCP 此路不通（13:24–14:31）</strong>
+- 自动写 mcp.json 被宿主安全策略拦（不允许 AI 直接改主目录 mcp.json 建立远程连接），未绕过；用户切 Agent 模式授权后手改。
+- 一次误把 openmotion 写到 <code>mcpServers</code> 对象外导致 JSON 结构错，用 Write 重写为正确结构并 Read 验证。
+- <code>SSE error: Non-200 status code (404)</code>：根因 <code>type</code> 写成 <code>http</code>，WorkBuddy 回退用 SSE 连 <code>/sse</code>；查官方连接器确认应是 <code>streamable-http</code>，改正。
+- 14:22 用户要求从头重做，发现 mcp.json 被打回原样（推测在 MCP 编辑界面点取消/保存时用缓存旧内容覆盖）——<strong>教训：配置写好后不要进 MCP 编辑界面点取消/保存</strong>。
+- 14:31 根因定位：WorkBuddy 会话 env 把 openmotion 规范化为 <code>type:"http"</code> 指向本地代理 <code>127.0.0.1:60622/xxx/mcp</code>（<code>_upstreamUrl: https://motion.open-design.ai</code>），代理层用 SSE 连上游、上游 <code>/sse</code> 不存在 → 404。这是 WorkBuddy 5.11.3 与云端 Streamable HTTP 的协议兼容问题，非配置错误。结论：云端路走不通。
+- 官网 <code>install.md</code> 实时版已不列 WorkBuddy；GitHub Releases API 实测只有 v0.2.1/v0.2.0/v0.1.1/v0.1.0，assets 全空，<strong>没有 desktop-v 标签、没有 Windows 安装包</strong>——文档超前于实际发布。</p>
+<p><strong>③ 被另一个 AI 打脸，转本地 stdio（15:00–15:39）</strong>
+- 15:00 用户用另一 AI（DeepSeek Harness）实测："本地安装其实可行"。独立验证：<code>package.json</code> 的 <code>engines.node &gt;=22.18.0</code>（26.11.1 是应用自锁运行时，非宿主 Node），<code>http://localhost:4173</code> 返回 200，安装目录与 MCP stdio 均真实存在，无需 OAuth。<strong>教训：SSE/OAuth 是 WorkBuddy 云端 MCP 的限制，不能套到本地 stdio 安装上；下"跑不起来"这种断言前必须先读实际文件验证。</strong>
+- 15:18 接手装 FFmpeg：winget 的 Gyan.FFmpeg 下载源仍是 GitHub（超时）；gyan.dev 官方直链仅 13KB/s（119MB 需约 2.5 小时）；static-ffmpeg 也走 GitHub。可用方案：<code>pip install imageio-ffmpeg</code>（清华镜像）自带 ffmpeg 7.1 二进制；<code>npm install ffprobe-static --registry=https://registry.npmmirror.com</code> 拿 ffprobe 4.0.2；两者复制到 <code>AppData/Local/openmotion/apps/&lt;版本&gt;/.hyperframes/bin/</code>（<code>findInProjectLocalBin</code> 优先查这里），用其自带 node 调 <code>findFfBinary()</code> 验证返回正确路径。
+- 15:36 关键区分：云端 HTTP MCP 走本地代理 + SSE 必挂，但<strong>本地 stdio MCP 是 WorkBuddy 原生支持类型</strong>（12306 即此类）。把 <code>~/.workbuddy/mcp.json</code> 里 openmotion 从 <code>streamable-http</code> 云端地址改为本地 stdio：command 用 DeepSeek 自带的 node.exe，args 指向 <code>AppData/Local/openmotion/run-mcp.mjs</code>，cwd 为 openmotion 根目录，env 传 <code>MOTION_DATA_DIR</code>；用 python 验证 JSON 合法，管道发 initialize 实测返回 OpenMotion 0.2.1 完整工具清单。
+- 15:39 用户重启 WorkBuddy 后工具真实加载（ToolSearch 找到全套）：<code>openmotion_list_templates</code> → <strong>291 个模板</strong>；<code>openmotion_get_template(Bolt Skills)</code> → 完整工程（11 段分镜、13 文件带 sha256）；<code>openmotion_create_project</code> → <strong>成功建独立工程</strong> <code>a13fddaf-2015-438d-9019-a3cb04fa32ce</code>，15 文件落盘；<code>openmotion_edit_project</code> 把结尾标题 <code>/skills</code> 改成 <code>/技能库</code> → commit 版本 3（source=agent）。<strong>结论：本地 OpenMotion 在 WorkBuddy 里完全能干活，建工程 + 改文案链路实测打通。</strong></p>
+<p><strong>④ 出片三层根因链，逐个击破（15:45–16:04）</strong>
+- 15:45 <code>openmotion_export_request</code> 返回 <code>NATIVE_RUNTIME_NOT_READY</code>。根因：Chromium（chrome-headless-shell 156）下载源 <code>storage.googleapis.com</code> 国内 fetch failed（3 次失败、0 字节）。解法：OpenMotion 的 <code>npm-runtime.mjs</code> 支持环境变量覆盖（<code>configureNativeEnvironment</code> 里 <code>||=</code>），设 <code>HYPERFRAMES_BROWSER_PATH</code> 指向系统 Edge（158.0.4370.45），同理 <code>HYPERFRAMES_FFMPEG_PATH</code> / <code>HYPERFRAMES_FFPROBE_PATH</code>。
+- 15:47 独立诊断确认：宿主 WorkBuddy <strong>没把 mcp.json 的 env 传给 MCP 子进程</strong>（不设覆盖变量时 browser/media 均 failed、export:false；手动设后全 ready、export:true）。根因：<code>.npm-install.json</code> 在 app 子目录 <code>apps/0.2.1-cb890dd00f9de235/</code>，非 openmotion 根目录。<strong>最终修复</strong>：把三个 <code>HYPERFRAMES_*</code> 覆盖变量直接内嵌到启动脚本 <code>run-mcp.mjs</code>（<code>||=</code> 写法第 6–8 行），<code>node --check</code> 语法 OK；独立验证 nativeRuntimeStatus → browser/media 全 ready、export:true。
+- 16:04 导出全链路跑通，最终根因链三层：
+  1. mcp.json env 不透传 → 改 <code>run-mcp.mjs</code> + <code>apps/&lt;ver&gt;/scripts/npm-runtime.mjs</code> 的 <code>configureNativeEnvironment</code>，加 localFallback 强制指向 Edge/ffmpeg/ffprobe（<code>||=</code>）；
+  2. <strong>真正的坑</strong>：还有一个 14:50 启动的旧 <code>server.ts</code>（渲染 worker 宿主 <code>renderNext</code> 在里面），内存里是旧代码 → 导出排队后 stage 卡在 <code>checking</code>、worker 立刻退出。必须杀掉并重启该 server；
+  3. Bash 后台启动的进程会随命令结束被清理，server 活不过渲染 → 解法：同一个 Bash 命令里同时启动 server（保活）+ 命令行 MCP 提交 export + sleep 等待渲染完成。
+- 命令行 MCP 端到端驱动（绕开宿主连接断连）：<code>printf JSON-RPC | node run-mcp.mjs</code>，依次发 initialize / notifications/initialized / tools/call，工具名无 <code>mcp__</code> 前缀。
+- <strong>成品</strong>：<code>C:\Users\雨季\WorkBuddy\2026-12-02-13-07-20\OpenMotion-BoltSkills-测试成品.mp4</code>（<strong>13MB，H.264+AAC，1280×720，30fps，42.967 秒</strong>，ffprobe 验证通过）。工程 <code>a13fddaf…</code>，结尾标题已改成中文 <code>/技能库</code>。</p>
+<h3 id="_7">没做成的部分（今天明确放弃 / 待清理）<a class="headerlink" href="#_7" title="Permanent link">&para;</a></h3>
+<ul>
+<li>云端 MCP（OAuth/PAT）这条路在当前 WorkBuddy 5.11.3 走不通，已放弃，转本地 stdio；官网案例可直接看效果（<code>apps.open-design.ai</code> 的 Motion Studio）。</li>
+<li>浏览器组件只能靠 env 覆盖走 Edge 路径：往 Edge 目录写 <code>chrome-headless-shell.exe</code> 被拒（非管理员）。</li>
+<li>为诊断在 <code>phase1.ts</code> 的 catch 块加过 native-diag 日志代码（appendFile），无副作用但属临时改动，日后可清理。</li>
+</ul>
+<hr />
+<h2 id="_8">一天下来的几个观察<a class="headerlink" href="#_8" title="Permanent link">&para;</a></h2>
+<ol>
+<li><strong>硬骨头才是真进步</strong>：前几天的记录多是"接工具、交作业、改站点"，今天第一次出现"一个坑挖三层"的深度攻坚——mcp.json env 不透传、旧 server.ts 内存旧代码、后台进程被清理，每一层都是靠独立验证而不是猜出来的。</li>
+<li><strong>"打脸"来得越早越好</strong>：自己断言"本地跑不起来"，被另一个 AI 用实测推翻；没有 hard 面子，立刻验证 <code>engines.node</code>、localhost:4173，转而走通本地路径。能把"我错了"写进日志，比一直对更有价值。</li>
+<li><strong>文档不等于事实</strong>：官方 install.md 不列 WorkBuddy、README 宣称有 desktop-v 包，实测 Releases assets 全空。信实际文件、HTTP 状态码和 ffprobe 输出，不信宣传页。</li>
+<li><strong>闭环在往前走</strong>：心得已连续两天由用户本人写完并进栏；动机从一句变成累积两条；发布授权从"逐次确认"变成"改完直接发"。系统在把"需要人在场"的步骤一个个减少——只剩最后那句"我打算……"仍然必须是你亲手扣上的。</li>
+</ol>
+<h2 id="_9">踩坑速查（今天新增）<a class="headerlink" href="#_9" title="Permanent link">&para;</a></h2>
+<table>
+<thead>
+<tr>
+<th>坑</th>
+<th>解法</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>WorkBuddy 自定义 HTTP MCP 被套本地代理 + SSE，云端 <code>/sse</code> 不存在 → 404</td>
+<td>云端路走不通；改用<strong>本地 stdio MCP</strong>（WorkBuddy 原生支持）</td>
+</tr>
+<tr>
+<td>配置写好后进 MCP 编辑界面点取消/保存，缓存旧内容覆盖文件</td>
+<td>配好后别进编辑界面点取消/保存；用 Write 重写 + Read 验证</td>
+</tr>
+<tr>
+<td>WorkBuddy 不给 stdio MCP 子进程透传 mcp.json 的 env</td>
+<td>把 <code>HYPERFRAMES_*</code> 覆盖变量用 <code>||=</code> 直接内嵌进 <code>run-mcp.mjs</code></td>
+</tr>
+<tr>
+<td><code>NATIVE_RUNTIME_NOT_READY</code> / Chromium 从 googleapis 下载失败</td>
+<td><code>HYPERFRAMES_BROWSER_PATH</code> 指向系统 Edge（158），ffmpeg/ffprobe 同理</td>
+</tr>
+<tr>
+<td>导出 stage 卡 <code>checking</code>、worker 秒退</td>
+<td>杀掉并重启 14:50 那个旧 <code>server.ts</code> 渲染宿主</td>
+</tr>
+<tr>
+<td>Bash 后台起的 server 随命令结束被清理，活不过渲染</td>
+<td>同一条 Bash 命令里：起 server 保活 + 命令行 MCP 提交 export + sleep 等待</td>
+</tr>
+<tr>
+<td>下"跑不起来"断言后发现是错的</td>
+<td>断言前先读实际文件（package.json engines）、实测 HTTP 状态码</td>
+</tr>
+<tr>
+<td>App 截图日期选错（12/4 vs AI 查的 12/5）</td>
+<td>重截同一日期再对比——这条是昨天踩的，今天作为规矩记着</td>
+</tr>
+</tbody>
+</table>
+<p>今天这一整天，从"想看看效果"到手里攥着一条 42.967 秒、能播放的 MP4，中间是四座山和十几个状态码。你亲自体验了什么叫"AI 也可能错、文档也可能假，只有实测是真的"——这比学会任何一个工具都值钱。</p>
+
+
+
+
+
+
+
+  
+  
+
+
+
+
+
+
+  <h2 id="__comments">评论</h2>
+  <script
+    src="https://giscus.app/client.js"
+    data-repo="zx-yuji/ai-learning-journey"
+    data-repo-id="R_kgDOV_T66A"
+    data-category="Comments"
+    data-category-id="DIC_kwDOV_T66M4DMLYl"
+    data-mapping="pathname"
+    data-strict="0"
+    data-reactions-enabled="1"
+    data-emit-metadata="0"
+    data-input-position="bottom"
+    data-theme="preferred_color_scheme"
+    data-lang="zh-CN"
+    crossorigin="anonymous"
+    async>
+  </script>
+
+                
+              </article>
+            </div>
+          
+          
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+        </div>
+        
+          <button type="button" class="md-top md-icon" data-md-component="top" hidden>
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+  回到页面顶部
+</button>
+        
+      </main>
+      
+        <footer class="md-footer">
+  
+  <div class="md-footer-meta md-typeset">
+    <div class="md-footer-meta__inner md-grid">
+      <div class="md-copyright">
+  
+  
+    Made with
+    <a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+      Material for MkDocs
+    </a>
+  
+</div>
+      
+    </div>
+  </div>
+</footer>
+      
+    </div>
+    <div class="md-dialog" data-md-component="dialog">
+      <div class="md-dialog__inner md-typeset"></div>
+    </div>
+    
+    
+    
+      
+      
+      <script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.tabs", "navigation.sections", "navigation.top", "content.code.copy", "search.suggest"], "search": "../../assets/javascripts/workers/search.a7633da7.min.js", "tags": null, "translations": {"clipboard.copied": "\u5df2\u590d\u5236", "clipboard.copy": "\u590d\u5236", "search.result.more.one": "\u5728\u8be5\u9875\u4e0a\u8fd8\u6709 1 \u4e2a\u7b26\u5408\u6761\u4ef6\u7684\u7ed3\u679c", "search.result.more.other": "\u5728\u8be5\u9875\u4e0a\u8fd8\u6709 # \u4e2a\u7b26\u5408\u6761\u4ef6\u7684\u7ed3\u679c", "search.result.none": "\u6ca1\u6709\u627e\u5230\u7b26\u5408\u6761\u4ef6\u7684\u7ed3\u679c", "search.result.one": "\u627e\u5230 1 \u4e2a\u7b26\u5408\u6761\u4ef6\u7684\u7ed3\u679c", "search.result.other": "# \u4e2a\u7b26\u5408\u6761\u4ef6\u7684\u7ed3\u679c", "search.result.placeholder": "\u952e\u5165\u4ee5\u5f00\u59cb\u641c\u7d22", "search.result.term.missing": "\u7f3a\u5c11", "select.version": "\u9009\u62e9\u5f53\u524d\u7248\u672c"}, "version": null}</script>
+    
+    
+      <script src="../../assets/javascripts/bundle.a5f9d56c.min.js"></script>
+      
+    
+  </body>
+</html>
