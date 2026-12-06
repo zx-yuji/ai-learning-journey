@@ -1,0 +1,2150 @@
+
+<!doctype html>
+<html lang="zh" class="no-js">
+  <head>
+    
+      <meta charset="utf-8">
+      <meta name="viewport" content="width=device-width,initial-scale=1">
+      
+        <meta name="description" content="记录我从零开始学习 AI 的经历、踩坑与收获">
+      
+      
+      
+        <link rel="canonical" href="https://zx-yuji.github.io/ai-learning-journey/records/2026-12-06/">
+      
+      
+        <link rel="prev" href="../">
+      
+      
+        <link rel="next" href="../2026-12-05/">
+      
+      
+        
+      
+      
+      <link rel="icon" href="../../assets/images/favicon.png">
+      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.8.2">
+    
+    
+      
+        <title>2026-12-06 - AI 学习之旅</title>
+      
+    
+    
+      <link rel="stylesheet" href="../../assets/stylesheets/main.57a0d79d.min.css">
+      
+        
+        <link rel="stylesheet" href="../../assets/stylesheets/palette.fb2fffe2.min.css">
+      
+      
+
+
+    
+    
+      
+    
+    
+      
+        
+        
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Roboto:300,300i,400,400i,700,700i%7CRoboto+Mono:400,400i,700,700i&display=fallback">
+        <style>:root{--md-text-font:"Roboto";--md-code-font:"Roboto Mono"}</style>
+      
+    
+    
+    <script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+    
+      
+
+    
+    
+  </head>
+  
+  
+    
+    
+      
+    
+    
+    
+    
+    <body dir="ltr" data-md-color-scheme="default" data-md-color-primary="indigo" data-md-color-accent="indigo">
+  
+    
+    <input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+    <input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+    <label class="md-overlay" for="__drawer"></label>
+    <div data-md-component="skip">
+      
+        
+        <a href="#2026-12-06" class="md-skip">
+          跳转至
+        </a>
+      
+    </div>
+    <div data-md-component="announce">
+      
+    </div>
+    
+    
+      
+
+<header class="md-header" data-md-component="header">
+  <nav class="md-header__inner md-grid" aria-label="页眉">
+    <a href="../.." title="AI 学习之旅" class="md-header__button md-logo" aria-label="AI 学习之旅" data-md-component="logo">
+      
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a3 3 0 0 0 3-3 3 3 0 0 0-3-3 3 3 0 0 0-3 3 3 3 0 0 0 3 3m0 3.54C9.64 9.35 6.5 8 3 8v11c3.5 0 6.64 1.35 9 3.54 2.36-2.19 5.5-3.54 9-3.54V8c-3.5 0-6.64 1.35-9 3.54"/></svg>
+
+    </a>
+    <label class="md-header__button md-icon" for="__drawer">
+      
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+    </label>
+    <div class="md-header__title" data-md-component="header-title">
+      <div class="md-header__ellipsis">
+        <div class="md-header__topic">
+          <span class="md-ellipsis">
+            AI 学习之旅
+          </span>
+        </div>
+        <div class="md-header__topic" data-md-component="header-topic">
+          <span class="md-ellipsis">
+            
+              2026-12-06
+            
+          </span>
+        </div>
+      </div>
+    </div>
+    
+      
+        <form class="md-header__option" data-md-component="palette">
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="indigo" data-md-color-accent="indigo"  aria-label="切换到深色模式"  type="radio" name="__palette" id="__palette_0">
+    
+      <label class="md-header__button md-icon" title="切换到深色模式" for="__palette_1" hidden>
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a4 4 0 0 0-4 4 4 4 0 0 0 4 4 4 4 0 0 0 4-4 4 4 0 0 0-4-4m0 10a6 6 0 0 1-6-6 6 6 0 0 1 6-6 6 6 0 0 1 6 6 6 6 0 0 1-6 6m8-9.31V4h-4.69L12 .69 8.69 4H4v4.69L.69 12 4 15.31V20h4.69L12 23.31 15.31 20H20v-4.69L23.31 12z"/></svg>
+      </label>
+    
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="indigo" data-md-color-accent="indigo"  aria-label="切换到浅色模式"  type="radio" name="__palette" id="__palette_1">
+    
+      <label class="md-header__button md-icon" title="切换到浅色模式" for="__palette_0" hidden>
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 18c-.89 0-1.74-.2-2.5-.55C11.56 16.5 13 14.42 13 12s-1.44-4.5-3.5-5.45C10.26 6.2 11.11 6 12 6a6 6 0 0 1 6 6 6 6 0 0 1-6 6m8-9.31V4h-4.69L12 .69 8.69 4H4v4.69L.69 12 4 15.31V20h4.69L12 23.31 15.31 20H20v-4.69L23.31 12z"/></svg>
+      </label>
+    
+  
+</form>
+      
+    
+    
+      <script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+    
+    
+    
+      
+      
+        <label class="md-header__button md-icon" for="__search">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        </label>
+        <div class="md-search" data-md-component="search" role="dialog">
+  <label class="md-search__overlay" for="__search"></label>
+  <div class="md-search__inner" role="search">
+    <form class="md-search__form" name="search">
+      <input type="text" class="md-search__input" name="query" aria-label="搜索" placeholder="搜索" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+      <label class="md-search__icon md-icon" for="__search">
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+      </label>
+      <nav class="md-search__options" aria-label="查找">
+        
+        <button type="reset" class="md-search__icon md-icon" title="清空当前内容" aria-label="清空当前内容" tabindex="-1">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+        </button>
+      </nav>
+      
+        <div class="md-search__suggest" data-md-component="search-suggest"></div>
+      
+    </form>
+    <div class="md-search__output">
+      <div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+        <div class="md-search-result" data-md-component="search-result">
+          <div class="md-search-result__meta">
+            正在初始化搜索引擎
+          </div>
+          <ol class="md-search-result__list" role="presentation"></ol>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+      
+    
+    
+      <div class="md-header__source">
+        <a href="https://github.com/zx-yuji/ai-learning-journey" title="前往仓库" class="md-source" data-md-component="source">
+  <div class="md-source__icon md-icon">
+    
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512"><!--! Font Awesome Free 7.1.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2025 Fonticons, Inc.--><path d="M439.6 236.1 244 40.5c-5.4-5.5-12.8-8.5-20.4-8.5s-15 3-20.4 8.4L162.5 81l51.5 51.5c27.1-9.1 52.7 16.8 43.4 43.7l49.7 49.7c34.2-11.8 61.2 31 35.5 56.7-26.5 26.5-70.2-2.9-56-37.3L240.3 199v121.9c25.3 12.5 22.3 41.8 9.1 55-6.4 6.4-15.2 10.1-24.3 10.1s-17.8-3.6-24.3-10.1c-17.6-17.6-11.1-46.9 11.2-56v-123c-20.8-8.5-24.6-30.7-18.6-45L142.6 101 8.5 235.1C3 240.6 0 247.9 0 255.5s3 15 8.5 20.4l195.6 195.7c5.4 5.4 12.7 8.4 20.4 8.4s15-3 20.4-8.4l194.7-194.7c5.4-5.4 8.4-12.8 8.4-20.4s-3-15-8.4-20.4"/></svg>
+  </div>
+  <div class="md-source__repository">
+    zx-yuji/ai-learning-journey
+  </div>
+</a>
+      </div>
+    
+  </nav>
+  
+</header>
+    
+    <div class="md-container" data-md-component="container">
+      
+      
+        
+          
+            
+<nav class="md-tabs" aria-label="标签" data-md-component="tabs">
+  <div class="md-grid">
+    <ul class="md-tabs__list">
+      
+        
+  
+  
+  
+  
+    <li class="md-tabs__item">
+      <a href="../.." class="md-tabs__link">
+        
+  
+  
+    
+  
+  首页
+
+      </a>
+    </li>
+  
+
+      
+        
+  
+  
+  
+    
+  
+  
+    
+    
+      <li class="md-tabs__item md-tabs__item--active">
+        <a href="../" class="md-tabs__link">
+          
+  
+  
+  学习记录
+
+        </a>
+      </li>
+    
+  
+
+      
+        
+  
+  
+  
+  
+    
+    
+      <li class="md-tabs__item">
+        <a href="../../reviews/" class="md-tabs__link">
+          
+  
+  
+  老师点评
+
+        </a>
+      </li>
+    
+  
+
+      
+        
+  
+  
+  
+  
+    <li class="md-tabs__item">
+      <a href="../../insights/" class="md-tabs__link">
+        
+  
+  
+    
+  
+  我的心得
+
+      </a>
+    </li>
+  
+
+      
+        
+  
+  
+  
+  
+    
+    
+      <li class="md-tabs__item">
+        <a href="../../homework/week7/" class="md-tabs__link">
+          
+  
+  
+  我的作业
+
+        </a>
+      </li>
+    
+  
+
+      
+        
+  
+  
+  
+  
+    
+    
+      <li class="md-tabs__item">
+        <a href="../../til/" class="md-tabs__link">
+          
+  
+  
+  每日记录
+
+        </a>
+      </li>
+    
+  
+
+      
+        
+  
+  
+  
+  
+    <li class="md-tabs__item">
+      <a href="../../about/" class="md-tabs__link">
+        
+  
+  
+    
+  
+  关于
+
+      </a>
+    </li>
+  
+
+      
+        
+  
+  
+  
+  
+    <li class="md-tabs__item">
+      <a href="../../resources/" class="md-tabs__link">
+        
+  
+  
+    
+  
+  学习资源
+
+      </a>
+    </li>
+  
+
+      
+    </ul>
+  </div>
+</nav>
+          
+        
+      
+      <main class="md-main" data-md-component="main">
+        <div class="md-main__inner md-grid">
+          
+            
+              
+              <div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+
+  
+
+
+<nav class="md-nav md-nav--primary md-nav--lifted" aria-label="导航栏" data-md-level="0">
+  <label class="md-nav__title" for="__drawer">
+    <a href="../.." title="AI 学习之旅" class="md-nav__button md-logo" aria-label="AI 学习之旅" data-md-component="logo">
+      
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a3 3 0 0 0 3-3 3 3 0 0 0-3-3 3 3 0 0 0-3 3 3 3 0 0 0 3 3m0 3.54C9.64 9.35 6.5 8 3 8v11c3.5 0 6.64 1.35 9 3.54 2.36-2.19 5.5-3.54 9-3.54V8c-3.5 0-6.64 1.35-9 3.54"/></svg>
+
+    </a>
+    AI 学习之旅
+  </label>
+  
+    <div class="md-nav__source">
+      <a href="https://github.com/zx-yuji/ai-learning-journey" title="前往仓库" class="md-source" data-md-component="source">
+  <div class="md-source__icon md-icon">
+    
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512"><!--! Font Awesome Free 7.1.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2025 Fonticons, Inc.--><path d="M439.6 236.1 244 40.5c-5.4-5.5-12.8-8.5-20.4-8.5s-15 3-20.4 8.4L162.5 81l51.5 51.5c27.1-9.1 52.7 16.8 43.4 43.7l49.7 49.7c34.2-11.8 61.2 31 35.5 56.7-26.5 26.5-70.2-2.9-56-37.3L240.3 199v121.9c25.3 12.5 22.3 41.8 9.1 55-6.4 6.4-15.2 10.1-24.3 10.1s-17.8-3.6-24.3-10.1c-17.6-17.6-11.1-46.9 11.2-56v-123c-20.8-8.5-24.6-30.7-18.6-45L142.6 101 8.5 235.1C3 240.6 0 247.9 0 255.5s3 15 8.5 20.4l195.6 195.7c5.4 5.4 12.7 8.4 20.4 8.4s15-3 20.4-8.4l194.7-194.7c5.4-5.4 8.4-12.8 8.4-20.4s-3-15-8.4-20.4"/></svg>
+  </div>
+  <div class="md-source__repository">
+    zx-yuji/ai-learning-journey
+  </div>
+</a>
+    </div>
+  
+  <ul class="md-nav__list" data-md-scrollfix>
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../.." class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    首页
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+    
+  
+  
+  
+    
+    
+    
+    
+      
+        
+        
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--active md-nav__item--section md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_2" checked>
+        
+          
+          <label class="md-nav__link" for="__nav_2" id="__nav_2_label" tabindex="">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    学习记录
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_2_label" aria-expanded="true">
+          <label class="md-nav__title" for="__nav_2">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    学习记录
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    日期索引
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+    
+  
+  
+  
+    <li class="md-nav__item md-nav__item--active">
+      
+      <input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+      
+      
+        
+      
+      
+        <label class="md-nav__link md-nav__link--active" for="__toc">
+          
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    2026-12-06
+  
+
+    
+  </span>
+  
+  
+
+          <span class="md-nav__icon md-icon"></span>
+        </label>
+      
+      <a href="./" class="md-nav__link md-nav__link--active">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    2026-12-06
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+      
+        
+
+<nav class="md-nav md-nav--secondary" aria-label="目录">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      目录
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#12-12" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        一览：12 段会话，12 项任务
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#12-05-22122213" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        一、昨晚那句话，今天开了工（12-05 22:12–22:13）
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#12401726" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        二、"画中游"：一幅画怎么活过来，六版迭代（12:40–17:26）
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#12501922" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        三、休眠舱：从一句游戏想法，到三幕通关完整版（12:50–19:22）
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#2040" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        四、"眼界加速器"教学系列开工（20:40）
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#20262059" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        五、网络安全"挖洞"科普 + 本地靶场（20:26–20:59）
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#1759182x" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        六、两件小成品与一次教学（17:59、18:2x）
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#_1" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        七、支线：期末周作业（如实记录，不占主线）
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#_2" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        一天下来的几个观察
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#_3" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        踩坑速查（今天新增）
+      
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../2026-12-05/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    2026-12-05
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../2026-12-04/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    2026-12-04
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../2026-12-03/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    2026-12-03
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../2026-12-02/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    2026-12-02
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../2026-12-01/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    2026-12-01
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../2026-11-30/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    2026-11-30
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../2026-11-29/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    2026-11-29
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../2026-11-28/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    2026-11-28
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../2026-11-27/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    2026-11-27
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_3" >
+        
+          
+          <label class="md-nav__link" for="__nav_3" id="__nav_3_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    老师点评
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_3_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_3">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    老师点评
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../reviews/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    日期索引
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../reviews/2026-12-06/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    2026-12-06
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../reviews/2026-12-05/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    2026-12-05
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../reviews/2026-12-04/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    2026-12-04
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../reviews/2026-12-03/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    2026-12-03
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../reviews/2026-12-02/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    2026-12-02
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../reviews/2026-12-01/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    2026-12-01
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../reviews/2026-11-30/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    2026-11-30
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../reviews/2026-11-29/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    2026-11-29
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../reviews/2026-11-28/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    2026-11-28
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../reviews/2026-11-27/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    2026-11-27
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../insights/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    我的心得
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_5" >
+        
+          
+          <label class="md-nav__link" for="__nav_5" id="__nav_5_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    我的作业
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_5_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_5">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    我的作业
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../homework/week7/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    第七周作业（提交版）
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../homework/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    作业索引
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../homework/2026-12-01-%E5%91%A8%E6%9C%AB%E5%87%BA%E9%80%83%E8%AE%A1%E5%88%92-12306%E7%9C%9F%E5%AE%9E%E8%BD%A6%E7%A5%A8/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    第7课 · 周末出逃计划（12306 真实车票）
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_6" >
+        
+          
+          <label class="md-nav__link" for="__nav_6" id="__nav_6_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    每日记录
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_6_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_6">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    每日记录
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+    
+  
+  
+    <li class="md-nav__item">
+      <a href="../../til/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Blog
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+    
+    
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_6_2" >
+        
+          
+          <label class="md-nav__link" for="__nav_6_2" id="__nav_6_2_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    归档
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_6_2_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_6_2">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    归档
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+    
+  
+  
+    <li class="md-nav__item">
+      <a href="../../til/archive/2026/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    2026
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../about/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    关于
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../resources/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    学习资源
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+  </ul>
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+            
+              
+              <div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+<nav class="md-nav md-nav--secondary" aria-label="目录">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      目录
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#12-12" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        一览：12 段会话，12 项任务
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#12-05-22122213" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        一、昨晚那句话，今天开了工（12-05 22:12–22:13）
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#12401726" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        二、"画中游"：一幅画怎么活过来，六版迭代（12:40–17:26）
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#12501922" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        三、休眠舱：从一句游戏想法，到三幕通关完整版（12:50–19:22）
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#2040" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        四、"眼界加速器"教学系列开工（20:40）
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#20262059" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        五、网络安全"挖洞"科普 + 本地靶场（20:26–20:59）
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#1759182x" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        六、两件小成品与一次教学（17:59、18:2x）
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#_1" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        七、支线：期末周作业（如实记录，不占主线）
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#_2" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        一天下来的几个观察
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#_3" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        踩坑速查（今天新增）
+      
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+          
+          
+            <div class="md-content" data-md-component="content">
+              
+              <article class="md-content__inner md-typeset">
+                
+                  
+
+
+  
+  
+
+
+<h1 id="2026-12-06">2026-12-06 学习过程全记录<a class="headerlink" href="#2026-12-06" title="Permanent link">&para;</a></h1>
+<p>本次统计窗口：2026-12-05 22:00 至 2026-12-06 22:00。</p>
+<p>今天一共和 WorkBuddy 协作了 12 段有记录的任务，从昨晚 22:12 你放下那句"我想先做出一个拿的出手的项目"，到晚上 20:59 本地靶场四个关卡全部验证通过。主题看着散——让画动起来、造飞船、挖漏洞、做课件——但有一条暗线钉得死死的：<strong>你昨晚说要做一个拿得出手的项目，今天就真的开了工，而且一天里做出两个能从开场玩到结局的东西。</strong> 这不是"又学了几个工具"，是"我把想法做成了成品"。</p>
+<h2 id="12-12">一览：12 段会话，12 项任务<a class="headerlink" href="#12-12" title="Permanent link">&para;</a></h2>
+<table>
+<thead>
+<tr>
+<th>时间</th>
+<th>任务</th>
+<th>主要产出</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>12-05 22:12–22:13</td>
+<td>目标表态 + 心得闭环</td>
+<td>"拿得出手的项目"新目标；心得双写发布（commit <code>373fd35</code> / gh-deploy <code>fe06e11</code>）</td>
+</tr>
+<tr>
+<td>12:40–17:26</td>
+<td>"画中游"六版迭代</td>
+<td>分层测试→画中游 1–5→入画工作台 1/2；任意图变可玩世界</td>
+</tr>
+<tr>
+<td>12:50–13:56</td>
+<td>休眠舱项目立项：想法 + 调研 + 设定</td>
+<td>GitHub 5 个项目核实；设定融合《氧气危机》+《月球》</td>
+</tr>
+<tr>
+<td>14:00–16:36</td>
+<td>休眠舱第一间网页原型</td>
+<td><code>sleeping-pod.html</code>：手动推进 / 俯视走动 / 失败结算 + 8 种合成音效</td>
+</tr>
+<tr>
+<td>16:52–17:28</td>
+<td>休眠舱第二间 + 存档</td>
+<td><code>corridor.html</code>：岔路功能舱 + 7 条线索 + 双房 localStorage 存档</td>
+</tr>
+<tr>
+<td>19:22</td>
+<td>休眠舱完整版</td>
+<td><code>full-game.html</code>（59KB）：8 场景三幕通关 + 四套系统</td>
+</tr>
+<tr>
+<td>17:59</td>
+<td>GitHub 成品入门教学</td>
+<td>"菜谱 vs 成品菜" + 三入口 + 三道小测</td>
+</tr>
+<tr>
+<td>18:2x</td>
+<td>鹈鹕骑自行车 SVG 动画</td>
+<td><code>pelican-bike.html</code>：两连杆逆运动学踩踏</td>
+</tr>
+<tr>
+<td>20:26–20:59</td>
+<td>网络安全"挖洞"科普 + 靶场</td>
+<td><code>local_lab.py</code>：零依赖本地靶场，4 关脚本验证通过</td>
+</tr>
+<tr>
+<td>20:40</td>
+<td>眼界加速器·AI 怎么读懂你</td>
+<td>第 1 课"从打字到回话"：切块→变号→找关系→蹦字</td>
+</tr>
+<tr>
+<td>15:20</td>
+<td>毕奥-萨伐尔实验作图（支线）</td>
+<td>4 组曲线 + A4 打印版 PNG/PDF</td>
+</tr>
+<tr>
+<td>16:4x</td>
+<td>光电效应数据处理（支线）</td>
+<td>h=6.775×10⁻³⁴ J·s，相对误差 2.25%，R²=0.989</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h2 id="12-05-22122213">一、昨晚那句话，今天开了工（12-05 22:12–22:13）<a class="headerlink" href="#12-05-22122213" title="Permanent link">&para;</a></h2>
+<p>统计窗口从昨晚 22:00 开始，第一件事就是你把方向定了。看完 12-05 的点评后，你说"我缓缓看"，随后补了一句新的：<strong>"我想先做出一个拿得出手的项目，下周没啥课了，要腾出时间。"</strong> 22:13 你确认上面那段话就是心得，于是它原样进了两处——<code>docs/reviews/2026-12-05.md</code> 末尾替换了"我打算……"留位，<code>docs/insights/index.md</code>「按日期」下新增 <code>### 2026-12-05</code>。发布链路 commit <code>373fd35</code> → push → gh-deploy <code>fe06e11</code> 全成功。这是你第一次把"做出一个拿得出手的项目"当成明确目标，还主动给下周腾时间——今天一整天的活，都是这句话的兑现。</p>
+<h2 id="12401726">二、"画中游"：一幅画怎么活过来，六版迭代（12:40–17:26）<a class="headerlink" href="#12401726" title="Permanent link">&para;</a></h2>
+<p>这是今天投入最长的一条线，工作区 <code>2026-12-06-12-39-35</code>。</p>
+<ul>
+<li><strong>立项（12:40–13:00）</strong>：承接昨晚的目标，你把想法定成"中国山水画 + 网页 + 让画动起来"。找图时 Wikimedia 全卷图直连 SSL 握手超时、书格只有 529×21 缩略图，最后从搜狐 CDN 拿到 9 张 640×1998 分段图（实为长卷旋转 90°），用 Pillow 转回横版。三次分层测试：①颜色抠形状——失败，矿物颜料色块交叠，山体发灰、房屋空洞；②垂直横条视差——小位移 20px 可行（12px 羽化），大位移断层；③局部抠树——小位移可用但露馅。<strong>关键技术决策：不拆画，往画里加东西</strong>——完整原图当舞台背景，动效靠新增（云雾/飞鸟/水波/船移），"走进去"靠角色 sprite + 镜头跟随。</li>
+<li><strong>找对标（13:00、13:34）</strong>：按你建议去 GitHub 找灵感，读了 4 个项目 README（<code>provos/parallax-maker</code> 116★ 的 AI inpainting 补洞、<code>parallax-studio</code> 本地深度图 75MB 模型、<code>brownhci/PortalInk</code> 的"传送门"、<code>JudyZZ/threejs-parallax-skill</code>）。你说"图还行，人物和互动效果很一般"，二轮又找到三个真正对口的成品：<code>fatasia/within</code>（入画，3D）、<code>JDhruv14/line-art-animation</code>（1531★，<code>gait()</code> 步态求解器，脚不打滑）、Meta 的 AnimatedDrawings。13:40 用受控浏览器实测 WITHIN：首屏转圈约 20 秒、点击多次超时、步行模式拖拽出现黑色三角穿模——结论是 3D 路线视觉上限高但加载重、碰撞不完善，对"拿得出手"是警示。</li>
+<li><strong>方向三次澄清，一次比一次准</strong>：</li>
+<li>14:04 你否定"操控角色探索"那版，明确要的是<strong>"画本身活过来"</strong>——画还是那幅画，但水在流、云在飘、船在走、人在动。对标定为 <code>xianxie6/qingming-riverside</code>（141 位人物各自过日子、时雨错峰撑伞、虹桥过船）。</li>
+<li>16:32 你说"难受，我还是没想到怎么让你做出我想要的效果"，我改成让你"指认 + 甩参考图"。16:28 你一句话锚定：<strong>"你知道 steam 上的饥荒吗，我想的是场景有层次感，人物在画里能动起来。"</strong> 这才说清真正的审美——饥荒式 2.5D：纵深地面、前后遮挡、脚下影子、有生命感的动作。重要自我修正：前几天抠层失败是因为想"从一张画里抠出层次"，而饥荒的做法是"层次本来就画出来"，路走反了。</li>
+<li>16:45 你再说"我给你一幅图，我可以直接做进那个世界玩的东西"——前面 4 版都是给《千里江山图》做的<strong>作品</strong>，你要的其实是能造作品的<strong>工具</strong>。</li>
+<li><strong>产出（旧版全部保留）</strong>：<code>分层测试.html</code>、<code>可玩测试.html</code>、<code>画中游2.html</code>、<code>画中游3.html</code>（无主角、3 船 + 4 行人 + 9 飞鸟 + 5 云气 + 3 炊烟、昼夜/时雨/巡游、配置驱动 <code>VOLUMES</code>）、<code>画中游4.html</code>（2.5D 纵深、按 y 排序遮挡、脚下投影）、<code>入画工作台.html</code>（上传任意图 + 标地面带 + 进入世界）、<code>入画工作台2.html</code>（纯前端 CV 自动识别天/水/地，26×N 网格 + 全图中位数相对阈值）、<code>画中游5.html</code>（37KB，照休眠舱原型补齐目标/线索/背包/对话/倒计时/结局/失败/音效，"归途"故事集齐 4 枚画眼）。用 headless Edge 1440×800 逐张截图验证白天/夜晚/雨天三态。</li>
+</ul>
+<h2 id="12501922">三、休眠舱：从一句游戏想法，到三幕通关完整版（12:50–19:22）<a class="headerlink" href="#12501922" title="Permanent link">&para;</a></h2>
+<p>工作区主要在 <code>2026-12-06-12-47-50</code>。</p>
+<ul>
+<li><strong>立项与设定（12:50–13:56）</strong>：你提出宇航员 + 飞船总部的游戏想法，选了"先聊想法、2D 卡通像素"。你问"Unity 游戏开发是不是你推荐的"——查证后如实告诉你<strong>不是</strong>（来源标记 marketplace、安装时间 12:50、无推荐记录），没冒领。13:35 去 GitHub 核实 5 个项目（<code>xentripetal/ProjectVerse</code> 23★ 设定几乎撞车、<code>Kenny-Haworth/Harvest-Moon-2.0</code> 299★ 种菜系统最全等），提醒你"借鉴思路别抄代码"。13:50 你主动补了个更好的设定：<strong>普通人降临未知空间（其实是飞船，玩家不知道），靠找线索和食物活下来</strong>，覆盖原版。13:52 找了四部电影借鉴（《月球》7.8、《氧气危机》、《心慌方》7.9、《火星救援》），13:56 你拍板<strong>融合《氧气危机》+《月球》</strong>：前者给"怎么开始"（休眠舱醒来、失忆、倒计时、碎片线索），后者给"揭开什么"（孤独、分身、身份真相）。结局不用二选一——让玩家自己选"逃出去"或"留下来重建"。</li>
+<li><strong>第一间网页原型（14:00–16:36）</strong>：本机没装 Unity（无 Hub、无 Editor），改用单文件 HTML 快速迭代。<code>sleeping-pod.html</code> 实现：氧气 5 分钟倒计时、5 个可点击热点、打字机对话、线索系统（4 条集齐 3 条自动开门）、背包（营养膏 +90 秒）、MILO 三次对话泄露"第 3 次唤醒"、双结局 + 失败态。随后按你的反馈连改数版：15:44"交互太快来不及看"→改成视觉小说式手动推进（"继续 ▸"按钮 + 空格/回车）；15:50"点继续没用"→查出热区太小 + 末尾无 pending 按钮不消失，加大热区并收起按钮；16:00 换成俯视走动（WASD/点地寻路 + 靠近按 E）；16:16、16:26 两次收窄对话框（最终居中窄条 620px、背景 .14→.32 渐变 + 毛玻璃）；16:36 加失败结算界面（glitch 标题"生命信号中断"）+ Web Audio 合成 8 种音效。</li>
+<li><strong>第二间 + 存档（16:52–17:28）</strong>：新建 <code>corridor.html</code>，先做长走廊（世界宽 2400、镜头跟随、迷雾地图 24 段、9 个调查点），17:28 又重构成"主走廊 + 三条岔路功能舱"（种植/医疗/货舱，世界 2400×500→2400×1200，镜头 X/Y 双轴、2D 网格小地图、线索 4→7）。两间都加 localStorage 自动存档（<code>pod_save_v1</code>/<code>corridor_save_v1</code>）。18:20 你问"完整设计会怎么做"，给出三幕 8 空间、30–45 分钟的蓝图。</li>
+<li><strong>完整版（19:22）</strong>：<code>full-game.html</code>（59KB 单文件），统一引擎 + 场景数据驱动，8 个场景从开场玩到双结局。四套系统全部落地：线索板拼合（c6+c7 解锁舰桥）、饥饿值、种植循环、双结局分支。headless Edge + CDP 全流程零 JS 错误，11 条线索、存档刷新恢复全通过，修了 4 个 bug。</li>
+</ul>
+<h2 id="2040">四、"眼界加速器"教学系列开工（20:40）<a class="headerlink" href="#2040" title="Permanent link">&para;</a></h2>
+<p>工作区 <code>2026-12-06-20-16-24</code>。你说"给我一些方向，一起做点东西"，四选一挑了"眼界加速器"，主题定为"AI 怎么读懂你"。用 teach 工作流搭了完整目录（MISSION / RESOURCES / NOTES / assets / lessons / reference），样式从概率论工作区复用。第 1 课 <code>lessons/0001-从打字到回话.html</code>：用"跟没学过中文的外星人传纸条"当锚物，串起切块→变号→找关系→蹦字四步，含三问卡、3 张内联 SVG（中文图注）、2 道点击反馈小测、6 条记忆卡，另配速查页。</p>
+<h2 id="20262059">五、网络安全"挖洞"科普 + 本地靶场（20:26–20:59）<a class="headerlink" href="#20262059" title="Permanent link">&para;</a></h2>
+<p>工作区 <code>2026-12-06-20-26-04</code>。你主动想聊"网络挖洞"——属主线"开拓眼界"。先用生活锚物讲清授权边界（靶场/CTF 随便挖、SRC 授权挖、未授权真实站点绝不碰），做了交互式 widget"奶茶铺找洞"（越权/SQL 注入/优惠券逻辑三关）。你选"上手真练"，搭了 <code>local_lab.py</code>：纯 Python 标准库、零依赖、绑定 127.0.0.1:8765，四关（订单越权、SQL 注入、XSS、优惠券变负数）每关带根因讲解。修了一个 bug（<code>parse_qs</code> 返回列表，直接与字符串比较导致优惠券判定失效，改 <code>[0]</code> 取值），四关脚本自动验证通过，服务后台运行中。</p>
+<h2 id="1759182x">六、两件小成品与一次教学（17:59、18:2x）<a class="headerlink" href="#1759182x" title="Permanent link">&para;</a></h2>
+<ul>
+<li><strong>GitHub 成品入门教学（17:59，工作区 17-58-08）</strong>：你困惑"点开文件夹只有代码，成品在哪"。用"菜谱 vs 成品菜"解释 GitHub 是代码仓库不是软件商店，成品在三处——README、Releases、Website/Demo 链接；看不懂英文就右键翻译 + 看截图。按你的偏好配了三条"学完能答出什么"、两张内联图、三道点击即反馈小测。</li>
+<li><strong>鹈鹕骑自行车 SVG 动画（18:2x，工作区 18-13-14）</strong>：交付 <code>pelican-bike.html</code>（单文件离线可用）。纯 HTML + CSS + SVG，车轮/曲柄 CSS 旋转，鹈鹕双腿用 SVG SMIL 逐帧 morph，脚的轨迹由两连杆逆运动学预先算出、始终落在脚踏上（1.8 秒一圈，两腿相位差半圈）。浏览器实测截图确认踩踏与转动正常。</li>
+</ul>
+<h2 id="_1">七、支线：期末周作业（如实记录，不占主线）<a class="headerlink" href="#_1" title="Permanent link">&para;</a></h2>
+<ul>
+<li><strong>毕奥-萨伐尔实验（15:20，工作区 15-18-54）</strong>：你上传手写数据表和教材要求，按 4 组曲线（直导体 B-I、B-r、圆回路 B-I、B-x）逐格核对手写数据（带负号取大小、涂改处取最终值），matplotlib 出 4 张高分辨率 PNG + <code>plot_biot_savart.py</code>；又按你改的竖版"一行一张图"做成 A4 竖向一列四行的打印版 PNG/PDF。</li>
+<li><strong>光电效应实验（16:4x，工作区 16-45-50）</strong>：旋转手写图辨读数据，做 U0-ν 线性拟合得 h = 6.775×10⁻³⁴ J·s（相对误差 2.25%，R²=0.989），出 3 张图 + 自包含 HTML 报告 + CSV。</li>
+<li><strong>星露谷风 2D 像素农场游戏（工作区 17-22-39）</strong>：你看到别人做的想试，写了单文件 <code>index.html</code>（Canvas + JS 无依赖），俯视移动、6 种工具、4 种作物、砍树挖矿、背包金币体力、村民对话、商店、存档，全中文界面。</li>
+</ul>
+<hr />
+<h2 id="_2">一天下来的几个观察<a class="headerlink" href="#_2" title="Permanent link">&para;</a></h2>
+<ol>
+<li><strong>昨晚的目标，今天兑现了。</strong> 12-05 心得里那句"拿得出手的项目"，今天变成了两个能从开场玩到结局的成品（休眠舱 <code>full-game.html</code>、画中游工作台）。从"想做"到"做出来"只隔一天，而且中间没有等我催。</li>
+<li><strong>你说不清需求时，"给个例子"比"描述需求"有用得多。</strong> 今天方向反复摇摆，最后是两件具体物把需求钉死的：14:04 甩对标《清明上河》定下"画活过来"，16:28 用"饥荒"锚定"场景层次感 + 人物能动"，17:26 你甩来自己做的 <code>sleeping-pod.html</code> 才让我看清"玩"到底是什么（目标/线索/背包/对话/倒计时/结局/音效）。以后再遇到这种卡壳，应该主动请你"给我看一个你觉得对的例子"。</li>
+<li><strong>你在意的是"掌控感"。</strong> 15:44"交互太快来不及看"、15:50"点继续没用"、16:16/16:26 两次"对话框太大调透明"——你反复要的不是功能，是"我能按自己的节奏来"。这跟你 12-03 说的"闭塞"是两回事，但同样指向"我要能自己掌控"。</li>
+<li><strong>主线很干净，支线没越界。</strong> 今天 10 段是主线（造作品、开眼界、做课件），只有 3 段是期末周作业（毕奥-萨伐尔、光电效应），我如实记下但没让它占重心——按你 12-03 定的规矩。</li>
+</ol>
+<h2 id="_3">踩坑速查（今天新增）<a class="headerlink" href="#_3" title="Permanent link">&para;</a></h2>
+<table>
+<thead>
+<tr>
+<th>坑</th>
+<th>解法</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>想从一张画里抠出层次，颜色分割山体发灰、房屋空洞</td>
+<td>换思路：不拆画，原图当背景，动效与元素靠"新增"；层次本来就画出来（饥荒式）</td>
+</tr>
+<tr>
+<td>自动识别景物用绝对亮度阈值，古画整体偏暗全判错</td>
+<td>改用"相对全图中位数"分类天/水/地</td>
+</tr>
+<tr>
+<td>quiz 的 <code>data-why</code> 属性用英文直引号，属性被截断、反馈只显半句</td>
+<td>一律用中文书名号「」</td>
+</tr>
+<tr>
+<td>打字机用 <code>textContent</code> 拼 span 显示错乱</td>
+<td>改成 <code>appendChild</code> 光标</td>
+</tr>
+<tr>
+<td>"继续"按钮点不动：热区太小 + 末尾无 pending 时不收起</td>
+<td>加大 padding/边框/底色 + 无 pending 时主动收起按钮</td>
+</tr>
+<tr>
+<td><code>parse_qs</code> 返回列表直接与字符串比较，优惠券判定失效</td>
+<td>取 <code>[0]</code></td>
+</tr>
+<tr>
+<td>WITHIN 3D 走进画里：加载 20 秒、拖拽穿模</td>
+<td>不追 3D，2.5D 纵深 + 前后遮挡更稳</td>
+</tr>
+</tbody>
+</table>
+<p>这就是 12-06 的全部。今晚的重点不是"你又做了多少东西"，是<strong>你终于把"想做一个拿得出手的项目"变成了真的在做</strong>——接下来只看这一件事往下长。</p>
+
+
+
+
+
+
+
+  
+  
+
+
+
+
+
+
+  <h2 id="__comments">评论</h2>
+  <script
+    src="https://giscus.app/client.js"
+    data-repo="zx-yuji/ai-learning-journey"
+    data-repo-id="R_kgDOV_T66A"
+    data-category="Comments"
+    data-category-id="DIC_kwDOV_T66M4DMLYl"
+    data-mapping="pathname"
+    data-strict="0"
+    data-reactions-enabled="1"
+    data-emit-metadata="0"
+    data-input-position="bottom"
+    data-theme="preferred_color_scheme"
+    data-lang="zh-CN"
+    crossorigin="anonymous"
+    async>
+  </script>
+
+                
+              </article>
+            </div>
+          
+          
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+        </div>
+        
+          <button type="button" class="md-top md-icon" data-md-component="top" hidden>
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+  回到页面顶部
+</button>
+        
+      </main>
+      
+        <footer class="md-footer">
+  
+  <div class="md-footer-meta md-typeset">
+    <div class="md-footer-meta__inner md-grid">
+      <div class="md-copyright">
+  
+  
+    Made with
+    <a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+      Material for MkDocs
+    </a>
+  
+</div>
+      
+    </div>
+  </div>
+</footer>
+      
+    </div>
+    <div class="md-dialog" data-md-component="dialog">
+      <div class="md-dialog__inner md-typeset"></div>
+    </div>
+    
+    
+    
+      
+      
+      <script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.tabs", "navigation.sections", "navigation.top", "content.code.copy", "search.suggest"], "search": "../../assets/javascripts/workers/search.a7633da7.min.js", "tags": null, "translations": {"clipboard.copied": "\u5df2\u590d\u5236", "clipboard.copy": "\u590d\u5236", "search.result.more.one": "\u5728\u8be5\u9875\u4e0a\u8fd8\u6709 1 \u4e2a\u7b26\u5408\u6761\u4ef6\u7684\u7ed3\u679c", "search.result.more.other": "\u5728\u8be5\u9875\u4e0a\u8fd8\u6709 # \u4e2a\u7b26\u5408\u6761\u4ef6\u7684\u7ed3\u679c", "search.result.none": "\u6ca1\u6709\u627e\u5230\u7b26\u5408\u6761\u4ef6\u7684\u7ed3\u679c", "search.result.one": "\u627e\u5230 1 \u4e2a\u7b26\u5408\u6761\u4ef6\u7684\u7ed3\u679c", "search.result.other": "# \u4e2a\u7b26\u5408\u6761\u4ef6\u7684\u7ed3\u679c", "search.result.placeholder": "\u952e\u5165\u4ee5\u5f00\u59cb\u641c\u7d22", "search.result.term.missing": "\u7f3a\u5c11", "select.version": "\u9009\u62e9\u5f53\u524d\u7248\u672c"}, "version": null}</script>
+    
+    
+      <script src="../../assets/javascripts/bundle.a5f9d56c.min.js"></script>
+      
+    
+  </body>
+</html>
