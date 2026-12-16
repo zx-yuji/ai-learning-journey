@@ -23,7 +23,7 @@ ai-learning-journey/
 │   ├── records/                    # 学习记录：日期索引 + 每天一个页面
 │   │   ├── index.md
 │   │   └── 2026-11-28.md
-│   ├── reviews/                    # 老师点评：同样按日期分
+│   ├── reviews/                    # 小白点评：同样按日期分
 │   │   ├── index.md
 │   │   └── 2026-11-28.md
 │   ├── insights/                   # 我的心得：自己的想法与判断
